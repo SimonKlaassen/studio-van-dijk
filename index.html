@@ -54,6 +54,8 @@ a{color:inherit}
 :focus-visible{outline:1px solid var(--text);outline-offset:4px}
 
 .bgtex{position:fixed;inset:0;z-index:0;background:var(--ground) url(bgy.jpg) center/cover no-repeat;pointer-events:none}
+/* iPhone: fill the large viewport (toolbars hidden) and the safe areas, so the drawing reaches the very bottom */
+.bgtex{inset:auto;left:0;right:0;top:calc(-1 * env(safe-area-inset-top,0px));height:calc(100vh + env(safe-area-inset-top,0px) + env(safe-area-inset-bottom,0px));height:calc(100lvh + env(safe-area-inset-top,0px) + env(safe-area-inset-bottom,0px))}
 .intro{position:fixed;inset:0;z-index:30;background:var(--ground);transition:opacity 2.4s ease}
 .intro video{width:100%;height:100%;object-fit:cover;display:block}
 .intro.out{opacity:0;pointer-events:none}
