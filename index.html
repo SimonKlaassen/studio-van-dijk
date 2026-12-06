@@ -249,6 +249,10 @@ html[lang="nl"] .en,html[lang="en"] .nl{display:none}
 
 /* Front page work */
 .row.home .work.wide{flex-basis:auto;width:auto!important}
+/* paintings shown at true relative size, from the Afmetingen field (B x H cm) */
+.row .work.scaled img{height:calc(var(--hcm) * clamp(4px,.58vw,8px))!important;width:auto!important;max-width:100%!important;max-height:none!important}
+@media (max-width:820px){.row .work.scaled{width:calc(var(--wcm) / 80 * 100%)!important}.row .work.scaled img{width:100%!important;height:auto!important}}
+
 .row.home .work.wide img,.row.home .work.wide video{width:auto!important;height:min(82vh,900px)!important;max-width:100%!important}
 @media (max-width:820px){.row.home .work.wide img{width:100%!important;height:auto!important}}
 
@@ -461,7 +465,9 @@ function workHTML(w){
   else if(w.image2){media=`<span class="duo"><img src="${esc(rel(w.image))}" alt="${esc(w.alt||w.title)}" loading="lazy" decoding="async"><img src="${esc(rel(w.image2))}" alt="" loading="lazy" decoding="async"></span>`;}
   else{media=`<img src="${esc(rel(w.image))}" alt="${esc(w.alt||w.title)}" loading="lazy" decoding="async">`+(w.spin?'<span class="badge360">360°</span>':'');}
   const extra=(w.image2?` data-img2="${esc(rel(w.image2))}"`:'')+(w.video?` data-video="${esc(rel(w.video))}"`:'')+(w.spin?` data-spin="${esc(rel(w.spin))}" data-frames="${+w.frames||36}"`:'');
-  return `<figure class="work${w.featured?' feat':''}${w.wide?' wide':''}" ${data}${extra}><button type="button" aria-label="${esc(w.title)}, ${tr(sold?'view':'view_buy')}">${media}</button><figcaption><span>${esc(w.title)}</span><span>${right}</span></figcaption></figure>`;
+  const m=String(w.size||'').match(/(\d+(?:[.,]\d+)?)\s*[x×]\s*(\d+(?:[.,]\d+)?)/i);
+  const sc=m&&!w.video&&!w.image2&&!w.spin?` scaled" style="--wcm:${parseFloat(m[1].replace(',','.'))};--hcm:${parseFloat(m[2].replace(',','.'))}`:'';
+  return `<figure class="work${w.featured?' feat':''}${w.wide?' wide':''}${sc}" ${data}${extra}><button type="button" aria-label="${esc(w.title)}, ${tr(sold?'view':'view_buy')}">${media}</button><figcaption><span>${esc(w.title)}</span><span>${right}</span></figcaption></figure>`;
 }
 let works=[];
 // Category filter via #hash
