@@ -329,6 +329,21 @@
       "alt": "Olieverfschilderij van twee palmbomen in een groene tuin op Ibiza, met onbeschilderd doek bovenaan, een wit vlakje linksonder en een okergele strook onderaan",
       "alt_en": "Oil painting of two palm trees in a green garden on Ibiza, with bare canvas at the top, a small white block at the lower left and an ochre band at the bottom",
       "year": "2026"
+    },
+    {
+      "title": "Zonder titel",
+      "title_en": "Untitled",
+      "category": "Schilderkunst",
+      "image": "img/schilderkunst/zonder-titel-papier.webp",
+      "cutout": true,
+      "technique": "Inkt en oliepastel op papier",
+      "technique_en": "Ink and oil pastel on paper",
+      "size": "97 × 69 cm",
+      "year": "2026",
+      "price": "Op aanvraag",
+      "status": "Beschikbaar",
+      "alt": "Gekreukt vel papier met groene en grijze inktvlekken en in het midden rode, paarse en zwarte krijtstreken",
+      "alt_en": "Crumpled sheet of paper with green and grey ink washes and red, purple and black crayon strokes in the centre"
     }
   ]
 }

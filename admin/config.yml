@@ -75,6 +75,7 @@ collections:
               - { name: technique_en, label: Techniek (Engels), widget: string, required: false, hint: "Bijvoorbeeld: Oil on canvas" }
               - { name: size, label: Afmetingen, widget: string, required: false, hint: "Bijvoorbeeld: 60 × 80 cm" }
               - { name: year, label: Jaar, widget: string, required: false, hint: "Bijvoorbeeld: 2026" }
+              - { name: cutout, label: "Losse afbeelding met schaduw (transparante achtergrond)", widget: boolean, required: false }
               - { name: price, label: Prijs, widget: string, default: "Op aanvraag", required: false, hint: "Bijvoorbeeld € 850, of Op aanvraag (wordt op de Engelse site automatisch On request)" }
               - name: status
                 label: Status

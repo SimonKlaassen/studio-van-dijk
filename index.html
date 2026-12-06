@@ -252,6 +252,9 @@ html[lang="nl"] .en,html[lang="en"] .nl{display:none}
 
 /* Front page work */
 .row.home .work.wide{flex-basis:auto;width:auto!important}
+/* 'cutout': transparent image (e.g. a loose sheet of paper) that lies on the background with a soft shadow following its shape */
+.work.cutout img{filter:drop-shadow(6px 10px 12px rgba(0,0,0,.55))}
+#bImg.cutout{box-shadow:none!important;background:none!important;filter:drop-shadow(5px 9px 12px rgba(0,0,0,.28))}
 /* paintings shown at true relative size, from the Afmetingen field (B x H cm) */
 .row .work.scaled{flex:0 0 100%}
 .row .work.scaled>button{width:fit-content;max-width:100%}
@@ -471,7 +474,7 @@ function workHTML(w){
   const extra=(w.image2?` data-img2="${esc(rel(w.image2))}"`:'')+(w.video?` data-video="${esc(rel(w.video))}"`:'')+(w.spin?` data-spin="${esc(rel(w.spin))}" data-frames="${+w.frames||36}"`:'');
   const m=String(w.size||'').match(/(\d+(?:[.,]\d+)?)\s*[x×]\s*(\d+(?:[.,]\d+)?)/i);
   const sc=m&&!w.video&&!w.image2&&!w.spin?` scaled" style="--wcm:${parseFloat(m[1].replace(',','.'))};--hcm:${parseFloat(m[2].replace(',','.'))}`:'';
-  return `<figure class="work${w.featured?' feat':''}${w.wide?' wide':''}${sc}" ${data}${extra}><button type="button" aria-label="${esc(w.title)}, ${tr(sold?'view':'view_buy')}">${media}</button><figcaption><span>${esc(w.title)}${w.year?`<span class="yr">, ${esc(w.year)}</span>`:''}</span><span>${right}</span></figcaption></figure>`;
+  return `<figure class="work${w.featured?' feat':''}${w.wide?' wide':''}${w.cutout?' cutout':''}${sc}" ${data}${extra}><button type="button" aria-label="${esc(w.title)}, ${tr(sold?'view':'view_buy')}">${media}</button><figcaption><span>${esc(w.title)}${w.year?`<span class="yr">, ${esc(w.year)}</span>`:''}</span><span>${right}</span></figcaption></figure>`;
 }
 let works=[];
 // Category filter via #hash
@@ -585,6 +588,7 @@ document.getElementById('wall').addEventListener('click',e=>{
   const btnEl=e.target.closest('.work > button');if(!btnEl)return;const w=btnEl.parentElement;
   last=btnEl;
   const im=w.querySelector('img'),bI=document.getElementById('bImg'),bV=document.getElementById('bVid');
+  bI.classList.toggle('cutout',w.classList.contains('cutout'));
   if(w.dataset.video){bI.hidden=true;bV.hidden=false;bV.dataset.src=w.dataset.video;loadVideo(bV).then(()=>bV.play()).catch(()=>{});}
   else{bV.hidden=true;bV.pause();bV.removeAttribute('src');bI.hidden=false;bI.src=im.src;bI.alt=im.alt;}
   const ims=w.querySelectorAll('img'),bI2=document.getElementById('bImg2');
