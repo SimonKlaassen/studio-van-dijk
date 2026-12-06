@@ -74,6 +74,7 @@ collections:
               - { name: technique, label: Techniek, widget: string, required: false, hint: "Bijvoorbeeld: Olieverf op doek" }
               - { name: technique_en, label: Techniek (Engels), widget: string, required: false, hint: "Bijvoorbeeld: Oil on canvas" }
               - { name: size, label: Afmetingen, widget: string, required: false, hint: "Bijvoorbeeld: 60 × 80 cm" }
+              - { name: year, label: Jaar, widget: string, required: false, hint: "Bijvoorbeeld: 2026" }
               - { name: price, label: Prijs, widget: string, default: "Op aanvraag", required: false, hint: "Bijvoorbeeld € 850, of Op aanvraag (wordt op de Engelse site automatisch On request)" }
               - name: status
                 label: Status
