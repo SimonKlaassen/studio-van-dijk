@@ -331,8 +331,8 @@
       "year": "2026"
     },
     {
-      "title": "Zonder titel",
-      "title_en": "Untitled",
+      "title": "Zonder titel I",
+      "title_en": "Untitled I",
       "category": "Schilderkunst",
       "image": "img/schilderkunst/zonder-titel-papier.webp",
       "cutout": true,
@@ -344,6 +344,21 @@
       "status": "Beschikbaar",
       "alt": "Gekreukt vel papier met groene en grijze waterverfvlekken en in het midden rode, paarse en zwarte krijtstreken",
       "alt_en": "Crumpled sheet of paper with green and grey watercolour washes and red, purple and black crayon strokes in the centre"
+    },
+    {
+      "title": "Zonder titel II",
+      "title_en": "Untitled II",
+      "category": "Schilderkunst",
+      "image": "img/schilderkunst/zonder-titel-zwart-wit.webp",
+      "cutout": true,
+      "technique": "Verf op papier",
+      "technique_en": "Paint on paper",
+      "size": "97 × 69 cm",
+      "year": "2026",
+      "price": "Op aanvraag",
+      "status": "Beschikbaar",
+      "alt": "Gekreukt wit vel papier met zwarte verf die vooral op de ribbels en kreukels is blijven zitten",
+      "alt_en": "Crumpled white sheet of paper with black paint caught mainly on the ridges and creases"
     }
   ]
 }
