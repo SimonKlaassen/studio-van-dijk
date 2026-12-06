@@ -25,7 +25,8 @@
 <meta name="twitter:description" content="Studio van Dijk is het atelier van Merel van Dijk: tekeningen, schilderkunst, keramiek, fotografie en handbeschilderde champagneflessen. Werk kopen of een opdracht aanvragen.">
 <meta name="twitter:image" content="https://studiovandijk.eu/og-image.jpg">
 <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebSite", "@id": "https://studiovandijk.eu/#website", "url": "https://studiovandijk.eu/", "name": "Studio van Dijk", "inLanguage": ["nl", "en"]}, {"@type": "Person", "@id": "https://studiovandijk.eu/#merel", "name": "Merel van Dijk", "jobTitle": "Kunstenaar", "url": "https://studiovandijk.eu/", "knowsAbout": ["Tekenen", "Schilderkunst", "Keramiek", "Fotografie"], "worksFor": {"@id": "https://studiovandijk.eu/#studio"}}, {"@type": "Organization", "@id": "https://studiovandijk.eu/#studio", "name": "Studio van Dijk", "url": "https://studiovandijk.eu/", "logo": "https://studiovandijk.eu/icon-192.png", "founder": {"@id": "https://studiovandijk.eu/#merel"}}]}</script>
-<style>:root{padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}body{margin:0}img{max-width:100%}[hidden]{display:none!important}</style>
+<style>:root{padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}body{margin:0}img{max-width:100%}[hidden]{display:none!important}@media print{.work img,.work video,.buy-img,.bduo,.spin{visibility:hidden!important}}
+</style>
 <title>Studio van Dijk</title>
 <link rel="icon" href="favicon.ico" sizes="any">
 <link rel="icon" type="image/png" href="icon-192.png">
@@ -238,9 +239,8 @@ html[lang="nl"] .en,html[lang="en"] .nl{display:none}
 /* Works: no selection, dragging or iOS long-press save menu */
 .work img,.work video,.buy-img img,.buy-img video,.bduo img{-webkit-user-drag:none;user-select:none;-webkit-user-select:none;-webkit-touch-callout:none}
 
-/* Subtle watermark on every work, also in the white view (visible in screenshots) */
-.work>button::after,.bduo::after,.spin::after{content:"\00a9  Studio van Dijk";position:absolute;right:.7em;bottom:.6em;z-index:2;pointer-events:none;
-  font:400 clamp(10px,.8vw,12px)/1 "Helvetica Neue",Helvetica,Arial,sans-serif;letter-spacing:.12em;color:rgba(255,255,255,.78);text-shadow:0 0 2px rgba(0,0,0,.55),0 0 6px rgba(0,0,0,.35);white-space:nowrap}
+/* Invisible shield over every image: right-click / long-press hits this layer, not the image, so "save image" is not offered */
+.work>button::after,.bduo::after,.spin::after{content:"";position:absolute;inset:0;z-index:2;background:transparent}
 .bduo{display:inline-flex;position:relative}
 .work>button:has(.badge360)::after{bottom:.6em}
 
@@ -575,6 +575,7 @@ setTheme('#141312');
 // Make casual saving of the works harder: no right-click menu, dragging or long-press save on images and video
 document.addEventListener('contextmenu',e=>{if(e.target.closest('.work,.buy-img,.bduo'))e.preventDefault();});
 document.addEventListener('dragstart',e=>{if(e.target.closest('.work,.buy-img,.bduo'))e.preventDefault();});
+document.addEventListener('keydown',e=>{if((e.metaKey||e.ctrlKey)&&['s','p'].includes(e.key.toLowerCase()))e.preventDefault();});
 // Purchase panel
 const buy=document.getElementById('buy'),f=document.getElementById('bForm'),done=document.getElementById('bDone'),bBuy=document.getElementById('bBuy');
 let last=null;
