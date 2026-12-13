@@ -359,6 +359,23 @@
       "status": "Beschikbaar",
       "alt": "Gekreukt wit vel papier met zwarte verf die vooral op de ribbels en kreukels is blijven zitten",
       "alt_en": "Crumpled white sheet of paper with black paint caught mainly on the ridges and creases"
+    },
+    {
+      "title": "Kopje III",
+      "title_en": "Bowl III",
+      "category": "Experiment",
+      "image": "img/experiment/kopje-iii/00.jpg",
+      "featured": true,
+      "solo": true,
+      "technique": "Keramiek, geglazuurd",
+      "technique_en": "Glazed ceramics",
+      "year": "2026",
+      "price": "Op aanvraag",
+      "status": "Beschikbaar",
+      "alt": "Keramisch kopje met gedeukte, bruin-wit geglazuurde buitenkant en een okergele binnenkant",
+      "alt_en": "Ceramic bowl with a dimpled brown-and-white glazed outside and an ochre-yellow inside",
+      "spin": "img/experiment/kopje-iii",
+      "frames": 37
     }
   ]
 }
