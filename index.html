@@ -465,6 +465,7 @@ function loadVideo(v){const s=v.dataset.src;if(!s)return Promise.resolve(v);
 const CATS={'Schilderkunst':'schilderkunst','Fotografie':'fotografie','Video':'video','Keramiek':'keramiek','Tekeningen':'tekeningen','Textiel':'textiel','Champagne':'champagne','Experiment':'experiment'};
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const rel=s=>String(s||'').replace(/^\/+/,'');
+const IMGV='20261214c';
 const L=(w,k)=>(LANG==='en'&&w[k+'_en'])||w[k]||'';
 const priceTxt=p=>(!p||p==='Op aanvraag')?tr('on_request'):p;
 function workHTML(w){
@@ -475,7 +476,7 @@ function workHTML(w){
   let media;
   if(w.video){const v=`<video data-src="${esc(rel(w.video))}" ${w.image?`poster="${esc(rel(w.image))}"`:''} muted loop playsinline autoplay preload="metadata" aria-label="${esc(w.alt||w.title)}"></video>`;media=w.image2?`<span class="duo">${v}<img src="${esc(rel(w.image2))}" alt="" loading="lazy" decoding="async"></span>`:v;}
   else if(w.image2){media=`<span class="duo"><img src="${esc(rel(w.image))}" alt="${esc(w.alt||w.title)}" loading="lazy" decoding="async"><img src="${esc(rel(w.image2))}" alt="" loading="lazy" decoding="async"></span>`;}
-  else{media=`<img src="${esc(rel(w.image))}" alt="${esc(w.alt||w.title)}" loading="lazy" decoding="async">`+(w.spin?'<span class="badge360">360°</span>':'');}
+  else{media=`<img src="${esc(rel(w.image))}${w.spin?'?v='+IMGV:''}" alt="${esc(w.alt||w.title)}" loading="lazy" decoding="async">`+(w.spin?'<span class="badge360">360°</span>':'');}
   const extra=(w.image2?` data-img2="${esc(rel(w.image2))}"`:'')+(w.video?` data-video="${esc(rel(w.video))}"`:'')+(w.spin?` data-spin="${esc(rel(w.spin))}" data-frames="${+w.frames||36}"`:'');
   const m=String(w.size||'').match(/(\d+(?:[.,]\d+)?)\s*[x×]\s*(\d+(?:[.,]\d+)?)/i);
   const sc=m&&!w.video&&!w.image2&&!w.spin?` scaled" style="--wcm:${parseFloat(m[1].replace(',','.'))};--hcm:${parseFloat(m[2].replace(',','.'))}`:'';
@@ -563,7 +564,7 @@ const spinEl=document.getElementById('bSpin'),spinImg=document.getElementById('b
 let spin=null;
 function stopSpin(){if(spin){cancelAnimationFrame(spin.raf);spin=null}spinEl.hidden=true;spinEl.classList.remove('used','drag');}
 function startSpin(base,n,alt){
-  const urls=[...Array(n)].map((_,i)=>`${base}/${String(i).padStart(2,'0')}.jpg`);
+  const urls=[...Array(n)].map((_,i)=>`${base}/${String(i).padStart(2,'0')}.jpg?v=${IMGV}`);
   urls.forEach(u=>{const im=new Image();im.src=u});
   spin={n,urls,f:0,raf:0,auto:!matchMedia('(prefers-reduced-motion: reduce)').matches,last:0};
   spinImg.src=urls[0];spinImg.alt=alt+' ('+tr('spin_alt')+')';spinEl.hidden=false;
