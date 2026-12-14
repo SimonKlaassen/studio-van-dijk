@@ -51,7 +51,7 @@ collections:
               - name: category
                 label: Categorie
                 widget: select
-                options: [Schilderkunst, Fotografie, Keramiek, Tekeningen, Champagne, Experiment]
+                options: [Schilderkunst, Fotografie, Keramiek, Tekeningen, Champagne]
                 default: Schilderkunst
               - name: image
                 label: Foto
@@ -77,6 +77,8 @@ collections:
               - { name: year, label: Jaar, widget: string, required: false, hint: "Bijvoorbeeld: 2026" }
               - { name: cutout, label: "Losse afbeelding met schaduw (transparante achtergrond)", widget: boolean, required: false }
               - { name: grid, label: "In raster (drie naast elkaar)", widget: boolean, required: false }
+              - { name: group, label: "Subsectie (bijv. Kopjes)", widget: string, required: false, hint: "Werken met dezelfde subsectie staan samen onder een eigen kopje binnen de categorie." }
+              - { name: group_en, label: "Subsectie (Engels)", widget: string, required: false }
               - { name: price, label: Prijs, widget: string, default: "Op aanvraag", required: false, hint: "Bijvoorbeeld € 850, of Op aanvraag (wordt op de Engelse site automatisch On request)" }
               - name: status
                 label: Status
