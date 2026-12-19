@@ -124,6 +124,11 @@ input::placeholder,textarea::placeholder{color:#4f4a45}
 .spinhint{position:absolute;left:50%;bottom:.8rem;transform:translateX(-50%);font-size:.75rem;letter-spacing:.06em;text-transform:uppercase;color:var(--text);background:rgba(20,19,18,.6);padding:.35rem .7rem;transition:opacity .4s;white-space:nowrap}
 .spin.used .spinhint{opacity:0}
 .buy-img{min-width:0;width:100%;display:grid;place-items:center}
+.gthumbs{display:flex;gap:.5rem;justify-content:center;flex-wrap:wrap;margin-top:.8rem}
+.gth{padding:0;border:1px solid transparent;background:none;cursor:pointer;opacity:.55;transition:opacity .2s,border-color .2s;line-height:0}
+.buy-img .gthumbs .gth img{width:72px!important;height:48px!important;max-width:none!important;max-height:none!important;object-fit:cover;display:block;box-shadow:none!important}
+.gth.on,.gth:hover{opacity:1;border-color:#1b1a18}
+@media (max-width:820px){.buy-img .gthumbs .gth img{width:52px!important;height:35px!important}.gthumbs{gap:.35rem}}
 .buy-img img,.buy-img video{max-width:100%;max-height:calc(100vh - 17rem);width:auto;height:auto;display:block;box-shadow:0 1px 2px rgba(0,0,0,.06),0 12px 40px rgba(0,0,0,.08)}
 .buy-info{display:grid;gap:1.1rem;width:min(100%,34rem);justify-items:center;text-align:center}
 .buy-info form{width:100%;text-align:left}
@@ -397,7 +402,7 @@ html[lang="nl"] .en,html[lang="en"] .nl{display:none}
 
 <div class="buy" id="buy" hidden role="dialog" aria-modal="true" aria-labelledby="bTitle">
   <div class="buy-in">
-    <div class="buy-img"><span class="bduo" id="bDuo"><img id="bImg" alt=""><video id="bVid" hidden controls loop muted playsinline></video><img id="bImg2" alt="" hidden></span><div class="spin" id="bSpin" hidden><img id="bSpinImg" alt="" draggable="false"><span class="spinhint" data-i18n="spin_hint">Sleep om te draaien</span></div></div>
+    <div class="buy-img"><span class="bduo" id="bDuo"><img id="bImg" alt=""><video id="bVid" hidden controls loop muted playsinline></video><img id="bImg2" alt="" hidden></span><div class="spin" id="bSpin" hidden><img id="bSpinImg" alt="" draggable="false"><span class="spinhint" data-i18n="spin_hint">Sleep om te draaien</span></div><div class="gthumbs" id="bThumbs" hidden></div></div>
     <div class="buy-info">
       <button class="close" type="button" id="bClose" data-i18n="close_x">Sluiten ✕</button>
       <h2 id="bTitle"></h2>
@@ -467,7 +472,7 @@ function loadVideo(v){const s=v.dataset.src;if(!s)return Promise.resolve(v);
 const CATS={'Schilderkunst':'schilderkunst','Fotografie':'fotografie','Video':'video','Keramiek':'keramiek','Tekeningen':'tekeningen','Textiel':'textiel','Champagne':'champagne','Experiment':'experiment'};
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const rel=s=>String(s||'').replace(/^\/+/,'');
-const IMGV='20261214e';
+const IMGV='20261219a';
 const L=(w,k)=>(LANG==='en'&&w[k+'_en'])||w[k]||'';
 const priceTxt=p=>(!p||p==='Op aanvraag')?tr('on_request'):p;
 function workHTML(w){
@@ -478,10 +483,10 @@ function workHTML(w){
   let media;
   if(w.video){const v=`<video data-src="${esc(rel(w.video))}" ${w.image?`poster="${esc(rel(w.image))}"`:''} muted loop playsinline autoplay preload="metadata" aria-label="${esc(w.alt||w.title)}"></video>`;media=w.image2?`<span class="duo">${v}<img src="${esc(rel(w.image2))}" alt="" loading="lazy" decoding="async"></span>`:v;}
   else if(w.image2){media=`<span class="duo"><img src="${esc(rel(w.image))}" alt="${esc(w.alt||w.title)}" loading="lazy" decoding="async"><img src="${esc(rel(w.image2))}" alt="" loading="lazy" decoding="async"></span>`;}
-  else{media=`<img src="${esc(rel(w.image))}${w.spin?'?v='+IMGV:''}" alt="${esc(w.alt||w.title)}" loading="lazy" decoding="async">`+(w.spin?'<span class="badge360">360°</span>':'');}
-  const extra=(w.image2?` data-img2="${esc(rel(w.image2))}"`:'')+(w.video?` data-video="${esc(rel(w.video))}"`:'')+(w.spin?` data-spin="${esc(rel(w.spin))}" data-frames="${+w.frames||36}"`:'');
+  else{media=`<img src="${esc(rel(w.image))}${w.spin?'?v='+IMGV:''}" alt="${esc(w.alt||w.title)}" loading="lazy" decoding="async">`+(w.spin?'<span class="badge360">360°</span>':(Array.isArray(w.images)&&w.images.length>1?`<span class="badge360">${w.images.length} ${LANG==='en'?'photos':"foto's"}</span>`:''));}
+  const extra=(w.image2?` data-img2="${esc(rel(w.image2))}"`:'')+(w.video?` data-video="${esc(rel(w.video))}"`:'')+(w.spin?` data-spin="${esc(rel(w.spin))}" data-frames="${+w.frames||36}"`:'')+(Array.isArray(w.images)&&w.images.length?` data-gallery="${esc(w.images.map(rel).join('|'))}"`:'');
   const m=String(w.size||'').match(/(\d+(?:[.,]\d+)?)\s*[x×]\s*(\d+(?:[.,]\d+)?)/i);
-  const sc=m&&!w.video&&!w.image2&&!w.spin?` scaled" style="--wcm:${parseFloat(m[1].replace(',','.'))};--hcm:${parseFloat(m[2].replace(',','.'))}`:'';
+  const sc=m&&!w.video&&!w.image2&&!w.spin&&!w.grid?` scaled" style="--wcm:${parseFloat(m[1].replace(',','.'))};--hcm:${parseFloat(m[2].replace(',','.'))}`:'';
   return `<figure class="work${w.featured?' feat':''}${w.wide?' wide':''}${w.cutout?' cutout':''}${w.grid?' grid':''}${sc}" ${data}${extra}><button type="button" aria-label="${esc(w.title)}, ${tr(sold?'view':'view_buy')}">${media}</button><figcaption><span>${esc(w.title)}${w.year?`<span class="yr">, ${esc(w.year)}</span>`:''}</span><span>${right}</span></figcaption></figure>`;
 }
 let works=[];
@@ -606,6 +611,9 @@ document.getElementById('wall').addEventListener('click',e=>{
   if(w.dataset.img2){bI2.src=w.dataset.img2;bI2.hidden=false;}else{bI2.hidden=true;bI2.removeAttribute('src');}
   document.getElementById('bDuo').classList.toggle('two',!bI2.hidden);
   stopSpin();if(w.dataset.spin){bI.hidden=true;startSpin(w.dataset.spin,+w.dataset.frames,im.alt);}
+  const th=document.getElementById('bThumbs');th.innerHTML='';th.hidden=true;
+  if(w.dataset.gallery){const g=w.dataset.gallery.split('|');bI.src=g[0]+'?v='+IMGV;
+    if(g.length>1){th.hidden=false;th.innerHTML=g.map((u,i)=>`<button type="button" class="gth${i?'':' on'}" data-u="${u}" aria-label="Foto ${i+1}"><img src="${u}?v=${IMGV}" alt="" loading="lazy"></button>`).join('');}}
   document.getElementById('bTitle').textContent=w.dataset.t;
   document.getElementById('bCat').textContent=w.dataset.catlabel;
   document.getElementById('bTech').textContent=w.dataset.tech;
@@ -618,6 +626,14 @@ document.getElementById('wall').addEventListener('click',e=>{
 });
 function closeBuy(){buy.hidden=true;document.documentElement.classList.remove('buy-open');setTheme('#141312');stopSpin();document.getElementById('bVid').pause();document.body.style.overflow='';if(last)last.focus();}
 document.getElementById('bClose').addEventListener('click',closeBuy);
+document.getElementById('bThumbs').addEventListener('click',e=>{const b=e.target.closest('.gth');if(!b)return;
+  document.getElementById('bImg').src=b.dataset.u+'?v='+IMGV;document.querySelectorAll('#bThumbs .gth').forEach(x=>x.classList.toggle('on',x===b));});
+let gx=null;document.querySelector('.buy-img').addEventListener('touchstart',e=>{gx=e.touches[0].clientX},{passive:true});
+document.querySelector('.buy-img').addEventListener('touchend',e=>{if(gx===null)return;const dx=e.changedTouches[0].clientX-gx;gx=null;
+  const bs=[...document.querySelectorAll('#bThumbs .gth')];if(bs.length<2||Math.abs(dx)<40||!document.getElementById('bSpin').hidden)return;
+  const i=bs.findIndex(x=>x.classList.contains('on'));bs[(i+(dx<0?1:bs.length-1))%bs.length].click();});
+addEventListener('keydown',e=>{if(buy.hidden)return;const bs=[...document.querySelectorAll('#bThumbs .gth')];if(bs.length<2)return;
+  if(e.key!=='ArrowRight'&&e.key!=='ArrowLeft')return;const i=bs.findIndex(x=>x.classList.contains('on'));bs[(i+(e.key==='ArrowRight'?1:bs.length-1))%bs.length].click();});
 addEventListener('keydown',e=>{if(e.key==='Escape'&&!buy.hidden)closeBuy()});
 bBuy.addEventListener('click',()=>{bBuy.hidden=true;f.hidden=false;document.getElementById('bName').focus();});
 f.addEventListener('submit',e=>{e.preventDefault();f.hidden=true;done.hidden=false;});
