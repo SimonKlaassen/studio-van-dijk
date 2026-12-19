@@ -472,7 +472,7 @@ function loadVideo(v){const s=v.dataset.src;if(!s)return Promise.resolve(v);
 const CATS={'Schilderkunst':'schilderkunst','Fotografie':'fotografie','Video':'video','Keramiek':'keramiek','Tekeningen':'tekeningen','Textiel':'textiel','Champagne':'champagne','Experiment':'experiment'};
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const rel=s=>String(s||'').replace(/^\/+/,'');
-const IMGV='20261219a';
+const IMGV='20261219b';
 const L=(w,k)=>(LANG==='en'&&w[k+'_en'])||w[k]||'';
 const priceTxt=p=>(!p||p==='Op aanvraag')?tr('on_request'):p;
 function workHTML(w){
