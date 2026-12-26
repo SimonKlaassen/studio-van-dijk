@@ -139,7 +139,9 @@
       "alt": "Vijf champagneflessen, met de hand beschilderd met roze heidetakjes en oranjerode bloemen, op een tafeltje in een groene tuin",
       "alt_en": "Five champagne bottles hand-painted with pink heather sprigs and orange-red flowers, on a small table in a green garden",
       "featured": true,
-      "solo": true
+      "solo": true,
+      "group": "Op aanvraag",
+      "group_en": "Made to order"
     },
     {
       "title": "Draak en kraanvogel (tweeluik)",
@@ -1043,20 +1045,6 @@
       "solo": true
     },
     {
-      "title": "Merel aan het werk",
-      "title_en": "Merel at work",
-      "category": "Champagne",
-      "image": "img/champagne/merel-schildert.jpg",
-      "featured": true,
-      "solo": true,
-      "technique": "Handbeschilderd glas",
-      "technique_en": "Hand-painted glass",
-      "price": "Op aanvraag",
-      "status": "Beschikbaar",
-      "alt": "Merel beschildert een champagnefles met roze bloesem, in tegenlicht",
-      "alt_en": "Merel painting a champagne bottle with pink blossom, against the light"
-    },
-    {
       "title": "Champagne voor Parkheuvel",
       "title_en": "Champagne for Parkheuvel",
       "category": "Champagne",
@@ -1068,7 +1056,9 @@
       "status": "Beschikbaar",
       "alt": "Tweeluik: video van een hand die de beschilderde fles ronddraait, en de fles op een houten tafel",
       "alt_en": "Diptych: video of a hand turning the painted bottle, and the bottle on a wooden table",
-      "video": "vid/champagne-fles.mp4"
+      "video": "vid/champagne-fles.mp4",
+      "group": "Op aanvraag",
+      "group_en": "Made to order"
     },
     {
       "title": "Rotsen in de branding",
