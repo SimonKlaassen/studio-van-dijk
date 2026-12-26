@@ -99,3 +99,4 @@ collections:
           - { name: motto_en, label: Motto (Engels), widget: string, required: false }
           - { name: email, label: E-mailadres, widget: string, required: false }
           - { name: instagram, label: Instagram, widget: string, required: false, hint: "Bijvoorbeeld @studiovandijk" }
+          - { name: formkey, label: "Web3Forms-code (optioneel)", widget: string, required: false, hint: "Met een code van web3forms.com worden aanvragen automatisch gemaild in plaats van via het mailprogramma van de bezoeker." }
