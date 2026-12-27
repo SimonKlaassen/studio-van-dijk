@@ -1020,9 +1020,6 @@
       "title_en": "Horse",
       "category": "Keramiek",
       "image": "img/keramiek/paard-strand-4.jpg",
-      "featured": true,
-      "solo": true,
-      "wide": true,
       "technique": "Geglazuurde keramiek",
       "technique_en": "Glazed ceramics",
       "price": "€ 2.500",
@@ -1035,7 +1032,8 @@
         "img/keramiek/paard-strand-2.jpg",
         "img/keramiek/paard-strand-5.jpg",
         "img/keramiek/paard.jpg"
-      ]
+      ],
+      "featured": true
     },
     {
       "title": "Silencio",
