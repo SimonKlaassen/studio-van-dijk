@@ -191,6 +191,7 @@
       "title_en": "Ceramics",
       "category": "Keramiek",
       "slides": [
+        "img/keramiek/slideshow/21.jpg",
         "img/keramiek/slideshow/00.jpg",
         "img/keramiek/slideshow/01.jpg",
         "img/keramiek/slideshow/11.jpg",
@@ -201,9 +202,10 @@
         "img/keramiek/slideshow/16.jpg",
         "img/keramiek/slideshow/17.jpg",
         "img/keramiek/slideshow/18.jpg",
-        "img/keramiek/slideshow/19.jpg"
+        "img/keramiek/slideshow/19.jpg",
+        "img/keramiek/slideshow/20.jpg"
       ],
-      "image": "img/keramiek/slideshow/00.jpg",
+      "image": "img/keramiek/slideshow/21.jpg",
       "alt": "Diavoorstelling van keramische kopjes en schalen van Merel van Dijk",
       "alt_en": "Slideshow of ceramic bowls and dishes by Merel van Dijk"
     },
