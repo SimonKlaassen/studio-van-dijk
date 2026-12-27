@@ -207,7 +207,8 @@
       ],
       "image": "img/keramiek/slideshow/21.jpg",
       "alt": "Diavoorstelling van keramische kopjes en schalen van Merel van Dijk",
-      "alt_en": "Slideshow of ceramic bowls and dishes by Merel van Dijk"
+      "alt_en": "Slideshow of ceramic bowls and dishes by Merel van Dijk",
+      "home": true
     },
     {
       "title": "Schaal",
