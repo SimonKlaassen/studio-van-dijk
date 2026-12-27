@@ -281,6 +281,7 @@ html[lang="nl"] .en,html[lang="en"] .nl{display:none}
 .row.home .work.slideshow{text-align:center}
 .ss::after{content:"";position:absolute;inset:0;z-index:1}
 .work .ss .ssb{all:unset;box-sizing:border-box;display:flex;align-items:center;justify-content:center;position:absolute;top:50%;transform:translateY(-50%);z-index:2;background:none;color:rgba(20,19,18,.6);border:0;width:2.2rem;height:2.2rem;font-size:1.6rem;font-weight:300;line-height:1;cursor:pointer;opacity:1;transition:color .2s}
+.work .ss .ssb svg{display:block;pointer-events:none}
 .work .ss .ssb:hover,.work .ss .ssb:focus-visible{color:rgba(20,19,18,.95)}.work .ss .ssb.prev{left:.3rem}.work .ss .ssb.next{right:.3rem}
 .ssn{position:absolute;right:.6rem;bottom:.6rem;z-index:2;font-family:var(--sans);font-size:13px;letter-spacing:.04em;color:rgba(20,19,18,.6);border:0;background:none;padding:0;line-height:1.2}
 @media (max-width:760px){.ssn{font-size:10px;right:.5rem;bottom:.4rem;letter-spacing:.02em}}
@@ -507,7 +508,7 @@ const priceTxt=p=>(!p||p==='Op aanvraag')?tr('on_request'):p;
 function workHTML(w){
   if(Array.isArray(w.slides)&&w.slides.length){const cat=CATS[w.category]||'keramiek';
     const alt=L(w,'alt')||'';const imgs=w.slides.map((u,i)=>`<img src="${esc(rel(u))}?v=${IMGV}" alt="${i?'':esc(alt)}" ${i>1?'loading="lazy" ':''}decoding="async" class="${i?'':'on'}">`).join('');
-    return `<figure class="work slideshow" ${w.home?'data-home="1" ':''}data-cat="${cat}" data-t="${esc(L(w,'title')||'')}"><div class="ss" aria-roledescription="carousel" aria-label="${esc(alt)}">${imgs}<button type="button" class="ssb prev" aria-label="${LANG==='en'?'Previous':'Vorige'}">‹</button><button type="button" class="ssb next" aria-label="${LANG==='en'?'Next':'Volgende'}">›</button><span class="ssn">1 / ${w.slides.length}</span></div><a class="sslink" href="#keramiek"><span class="nl">Bekijk alle keramiek</span><span class="en">View all ceramics</span> →</a></figure>`;}
+    return `<figure class="work slideshow" ${w.home?'data-home="1" ':''}data-cat="${cat}" data-t="${esc(L(w,'title')||'')}"><div class="ss" aria-roledescription="carousel" aria-label="${esc(alt)}">${imgs}<button type="button" class="ssb prev" aria-label="${LANG==='en'?'Previous':'Vorige'}"><svg viewBox="0 0 12 22" width="12" height="22" aria-hidden="true"><path d="M10 2 2 11l8 9" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button><button type="button" class="ssb next" aria-label="${LANG==='en'?'Next':'Volgende'}"><svg viewBox="0 0 12 22" width="12" height="22" aria-hidden="true"><path d="m2 2 8 9-8 9" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button><span class="ssn">1 / ${w.slides.length}</span></div><a class="sslink" href="#keramiek"><span class="nl">Bekijk alle keramiek</span><span class="en">View all ceramics</span> →</a></figure>`;}
   const cat=CATS[w.category]||'schilderkunst',sold=w.status==='Verkocht',catLbl=tr('cat_'+cat);
   w={...w,title:L(w,'title'),technique:L(w,'technique'),alt:L(w,'alt'),category:catLbl,price:priceTxt(w.price)};
   const right=sold?esc(tr('sold')):'';
