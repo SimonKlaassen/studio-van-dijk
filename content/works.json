@@ -1033,7 +1033,7 @@
         "img/keramiek/paard-strand-5.jpg",
         "img/keramiek/paard.jpg"
       ],
-      "featured": true
+      "fit": true
     },
     {
       "title": "Silencio",
