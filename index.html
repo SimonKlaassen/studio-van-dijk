@@ -264,6 +264,15 @@ html[lang="nl"] .en,html[lang="en"] .nl{display:none}
 
 /* 'wide': shown at the full width of the column, whatever its shape */
 .row .work.wide{flex-basis:100%}
+.row .work.slideshow{flex:0 0 100%;margin:0 0 2.4rem!important}
+.ss{position:relative;width:100%;aspect-ratio:3/2;max-height:calc(100svh - 8rem);overflow:hidden;background:#e9e8e6}
+.ss img{position:absolute;inset:0;width:100%!important;height:100%!important;max-height:none!important;object-fit:contain;opacity:0;transition:opacity .9s ease}
+.ss img.on{opacity:1}
+.ss::after{content:"";position:absolute;inset:0;z-index:1}
+.work .ss .ssb{all:unset;box-sizing:border-box;display:flex;align-items:center;justify-content:center;position:absolute;top:50%;transform:translateY(-50%);z-index:2;background:rgba(20,19,18,.35);color:#fff;border:0;width:2.6rem;height:2.6rem;font-size:1.6rem;line-height:1;cursor:pointer;opacity:0;transition:opacity .2s}
+.ss:hover .ssb{opacity:1!important}.work .ss .ssb.prev{left:.6rem}.work .ss .ssb.next{right:.6rem}
+.ssn{position:absolute;right:.7rem;bottom:.6rem;z-index:2;font-size:.75rem;color:#fff;background:rgba(20,19,18,.35);padding:.15rem .5rem}
+@media (hover:none){.work .ss .ssb{opacity:.8}}
 .row .work.fit{flex:0 0 100%;margin-bottom:1.5rem!important}
 .row .work.fit>button{width:fit-content;max-width:100%}
 .row .work.fit img{height:auto!important;width:auto!important;max-width:100%!important;max-height:calc(100svh - 8rem)!important;object-fit:contain}
@@ -479,10 +488,13 @@ function loadVideo(v){const s=v.dataset.src;if(!s)return Promise.resolve(v);
 const CATS={'Schilderkunst':'schilderkunst','Fotografie':'fotografie','Video':'video','Keramiek':'keramiek','Tekeningen':'tekeningen','Textiel':'textiel','Champagne':'champagne','Experiment':'experiment'};
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const rel=s=>String(s||'').replace(/^\/+/,'');
-const IMGV='20261227a';
+const IMGV='20261227b';
 const L=(w,k)=>(LANG==='en'&&w[k+'_en'])||w[k]||'';
 const priceTxt=p=>(!p||p==='Op aanvraag')?tr('on_request'):p;
 function workHTML(w){
+  if(Array.isArray(w.slides)&&w.slides.length){const cat=CATS[w.category]||'keramiek';
+    const alt=L(w,'alt')||'';const imgs=w.slides.map((u,i)=>`<img src="${esc(rel(u))}?v=${IMGV}" alt="${i?'':esc(alt)}" ${i>1?'loading="lazy" ':''}decoding="async" class="${i?'':'on'}">`).join('');
+    return `<figure class="work slideshow" data-cat="${cat}" data-t="${esc(L(w,'title')||'')}"><div class="ss" aria-roledescription="carousel" aria-label="${esc(alt)}">${imgs}<button type="button" class="ssb prev" aria-label="${LANG==='en'?'Previous':'Vorige'}">‹</button><button type="button" class="ssb next" aria-label="${LANG==='en'?'Next':'Volgende'}">›</button><span class="ssn">1 / ${w.slides.length}</span></div></figure>`;}
   const cat=CATS[w.category]||'schilderkunst',sold=w.status==='Verkocht',catLbl=tr('cat_'+cat);
   w={...w,title:L(w,'title'),technique:L(w,'technique'),alt:L(w,'alt'),category:catLbl,price:priceTxt(w.price)};
   const right=sold?esc(tr('sold')):'';
@@ -496,6 +508,12 @@ function workHTML(w){
   const sc=m&&!w.video&&!w.image2&&!w.spin&&!w.grid?` scaled" style="--wcm:${parseFloat(m[1].replace(',','.'))};--hcm:${parseFloat(m[2].replace(',','.'))}`:'';
   return `<figure class="work${w.featured?' feat':''}${w.wide?' wide':''}${w.fit?' fit':''}${w.cutout?' cutout':''}${w.grid?' grid':''}${sc}" ${data}${extra}><button type="button" aria-label="${esc(w.title)}, ${tr(sold?'view':'view_buy')}">${media}</button><figcaption><span>${esc(w.title)}${w.year?`<span class="yr">, ${esc(w.year)}</span>`:''}</span><span>${right}</span></figcaption></figure>`;
 }
+function ssGo(ss,d){const im=[...ss.querySelectorAll('img')];let i=im.findIndex(x=>x.classList.contains('on'));im[i].classList.remove('on');i=(i+d+im.length)%im.length;im[i].classList.add('on');
+  const n=im[(i+1)%im.length];if(n.loading==='lazy')n.loading='eager';ss.querySelector('.ssn').textContent=(i+1)+' / '+im.length;}
+document.addEventListener('click',e=>{const b=e.target.closest('.ssb');if(!b)return;const ss=b.closest('.ss');ssGo(ss,b.classList.contains('next')?1:-1);ss.dataset.hold=Date.now();});
+setInterval(()=>{document.querySelectorAll('.work.slideshow:not([hidden]) .ss').forEach(ss=>{if(ss.matches(':hover'))return;if(Date.now()-(+ss.dataset.hold||0)<8000)return;const r=ss.getBoundingClientRect();if(r.bottom<0||r.top>innerHeight)return;ssGo(ss,1);});},3500);
+document.addEventListener('touchstart',e=>{const ss=e.target.closest('.ss');if(ss)ss._x=e.touches[0].clientX},{passive:true});
+document.addEventListener('touchend',e=>{const ss=e.target.closest('.ss');if(!ss||ss._x==null)return;const dx=e.changedTouches[0].clientX-ss._x;ss._x=null;if(Math.abs(dx)>40){ssGo(ss,dx<0?1:-1);ss.dataset.hold=Date.now();}});
 let works=[];
 // Category filter via #hash
 const about=document.getElementById('over');
