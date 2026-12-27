@@ -255,6 +255,7 @@ html.buy-open .site{visibility:hidden}
 /* Language blocks for the legal pages */
 html[lang="nl"] .en,html[lang="en"] .nl{display:none}
 .legal{margin:1.2rem 0 0;color:var(--quiet);font-size:11px!important}
+@media (min-width:821px){aside .legal{position:fixed;left:max(16px,env(safe-area-inset-left,0px));bottom:max(1.1rem,env(safe-area-inset-bottom,0px));margin:0;z-index:5}html.buy-open aside .legal{visibility:hidden}}
 .legal a{color:var(--quiet);text-decoration:none}
 .legal a:hover{color:var(--text)}
 .doc{max-width:38rem;align-self:flex-start}
