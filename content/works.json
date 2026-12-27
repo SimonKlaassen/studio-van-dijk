@@ -192,12 +192,12 @@
       "category": "Keramiek",
       "group": "Sammarra",
       "group_en": "Sammarra",
-      "image": "img/keramiek/sammarra-schaal/00.jpg",
+      "image": "img/keramiek/sammarra-schaal/03.jpg",
       "images": [
+        "img/keramiek/sammarra-schaal/03.jpg",
         "img/keramiek/sammarra-schaal/00.jpg",
         "img/keramiek/sammarra-schaal/01.jpg",
         "img/keramiek/sammarra-schaal/02.jpg",
-        "img/keramiek/sammarra-schaal/03.jpg",
         "img/keramiek/sammarra-schaal/04.jpg",
         "img/keramiek/sammarra-schaal/05.jpg"
       ],
@@ -206,8 +206,8 @@
       "year": "2026",
       "price": "Op aanvraag",
       "status": "Verkocht",
-      "alt": "Keramische schaal met een grillige, opengewerkte rand vol gaatjes en een glanzende glazuur in wit, lichtblauw en okerbruin",
-      "alt_en": "Ceramic dish with an irregular, pierced rim full of holes and a glossy glaze in white, pale blue and ochre brown",
+      "alt": "Keramische schaal van bovenaf, met een grillige, opengewerkte rand vol gaatjes en een glanzende glazuur in wit, lichtblauw en okerbruin",
+      "alt_en": "Ceramic dish seen from above, with an irregular, pierced rim full of holes and a glossy glaze in white, pale blue and ochre brown",
       "fit": true
     },
     {
