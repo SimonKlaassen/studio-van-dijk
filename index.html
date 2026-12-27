@@ -265,8 +265,8 @@ html[lang="nl"] .en,html[lang="en"] .nl{display:none}
 /* 'wide': shown at the full width of the column, whatever its shape */
 .row .work.wide{flex-basis:100%}
 .row .work.slideshow{flex:0 0 100%;margin:0 0 2.4rem!important}
-.ss{position:relative;width:100%;aspect-ratio:3/2;max-height:calc(100svh - 8rem);overflow:hidden;background:#e9e8e6}
-.ss img{position:absolute;inset:0;width:100%!important;height:100%!important;max-height:none!important;object-fit:contain;opacity:0;transition:opacity .9s ease}
+.ss{position:relative;width:100%;aspect-ratio:3/2;max-height:calc(100svh - 8rem);overflow:hidden;background:transparent}
+.ss img{position:absolute;inset:0;width:100%!important;height:100%!important;max-height:none!important;object-fit:cover;opacity:0;transition:opacity .9s ease}
 .ss img.on{opacity:1}
 .ss::after{content:"";position:absolute;inset:0;z-index:1}
 .work .ss .ssb{all:unset;box-sizing:border-box;display:flex;align-items:center;justify-content:center;position:absolute;top:50%;transform:translateY(-50%);z-index:2;background:rgba(20,19,18,.35);color:#fff;border:0;width:2.6rem;height:2.6rem;font-size:1.6rem;line-height:1;cursor:pointer;opacity:0;transition:opacity .2s}
@@ -511,7 +511,7 @@ function workHTML(w){
 function ssGo(ss,d){const im=[...ss.querySelectorAll('img')];let i=im.findIndex(x=>x.classList.contains('on'));im[i].classList.remove('on');i=(i+d+im.length)%im.length;im[i].classList.add('on');
   const n=im[(i+1)%im.length];if(n.loading==='lazy')n.loading='eager';ss.querySelector('.ssn').textContent=(i+1)+' / '+im.length;}
 document.addEventListener('click',e=>{const b=e.target.closest('.ssb');if(!b)return;const ss=b.closest('.ss');ssGo(ss,b.classList.contains('next')?1:-1);ss.dataset.hold=Date.now();});
-setInterval(()=>{document.querySelectorAll('.work.slideshow:not([hidden]) .ss').forEach(ss=>{if(ss.matches(':hover'))return;if(Date.now()-(+ss.dataset.hold||0)<8000)return;const r=ss.getBoundingClientRect();if(r.bottom<0||r.top>innerHeight)return;ssGo(ss,1);});},3500);
+setInterval(()=>{document.querySelectorAll('.work.slideshow:not([hidden]) .ss').forEach(ss=>{if(Date.now()-(+ss.dataset.hold||0)<5000)return;const r=ss.getBoundingClientRect();if(r.bottom<0||r.top>innerHeight)return;ssGo(ss,1);});},3500);
 document.addEventListener('touchstart',e=>{const ss=e.target.closest('.ss');if(ss)ss._x=e.touches[0].clientX},{passive:true});
 document.addEventListener('touchend',e=>{const ss=e.target.closest('.ss');if(!ss||ss._x==null)return;const dx=e.changedTouches[0].clientX-ss._x;ss._x=null;if(Math.abs(dx)>40){ssGo(ss,dx<0?1:-1);ss.dataset.hold=Date.now();}});
 let works=[];
