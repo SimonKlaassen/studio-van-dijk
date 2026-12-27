@@ -1019,7 +1019,7 @@
       "title": "Paard",
       "title_en": "Horse",
       "category": "Keramiek",
-      "image": "img/keramiek/paard.jpg",
+      "image": "img/keramiek/paard-strand-3.jpg",
       "featured": true,
       "solo": true,
       "wide": true,
@@ -1027,14 +1027,14 @@
       "technique_en": "Glazed ceramics",
       "price": "€ 2.500",
       "status": "Beschikbaar",
-      "alt": "Keramieken paard met lange gegroefde manen en een gespikkeld wit, groen en zwart glazuur, met een wit koord, op een jute vloerkleed voor een linnen gordijn",
-      "alt_en": "Ceramic horse with a long ridged mane and speckled white, green and black glaze, with a white cord, on a jute rug in front of a linen curtain",
+      "alt": "Keramieken paard met lange gegroefde manen en een gespikkeld wit, groen en zwart glazuur, op het strand voor de branding",
+      "alt_en": "Ceramic horse with a long ridged mane and speckled white, green and black glaze, on the beach in front of the surf",
       "images": [
-        "img/keramiek/paard.jpg",
-        "img/keramiek/paard-strand-2.jpg",
         "img/keramiek/paard-strand-3.jpg",
+        "img/keramiek/paard-strand-2.jpg",
         "img/keramiek/paard-strand-4.jpg",
-        "img/keramiek/paard-strand-5.jpg"
+        "img/keramiek/paard-strand-5.jpg",
+        "img/keramiek/paard.jpg"
       ]
     },
     {
