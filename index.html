@@ -509,7 +509,7 @@ function workHTML(w){
   let media;
   if(w.video){const v=`<video data-src="${esc(rel(w.video))}" ${w.image?`poster="${esc(rel(w.image))}"`:''} muted loop playsinline autoplay preload="metadata" aria-label="${esc(w.alt||w.title)}"></video>`;media=w.image2?`<span class="duo">${v}<img src="${esc(rel(w.image2))}" alt="" loading="lazy" decoding="async"></span>`:v;}
   else if(w.image2){media=`<span class="duo"><img src="${esc(rel(w.image))}" alt="${esc(w.alt||w.title)}" loading="lazy" decoding="async"><img src="${esc(rel(w.image2))}" alt="" loading="lazy" decoding="async"></span>`;}
-  else{media=`<img src="${esc(rel(w.image))}${w.spin?'?v='+IMGV:''}" alt="${esc(w.alt||w.title)}" loading="lazy" decoding="async">`+(w.spin?'<span class="badge360">360°</span>':(Array.isArray(w.images)&&w.images.length>1?`<span class="badge360">${w.images.length} ${LANG==='en'?'photos':"foto's"}</span>`:''));}
+  else{media=`<img src="${esc(rel(w.image))}${w.spin?'?v='+IMGV:''}" alt="${esc(w.alt||w.title)}" loading="lazy" decoding="async">`+(w.spin?'<span class="badge360">360°</span>':'');}
   const extra=(w.image2?` data-img2="${esc(rel(w.image2))}"`:'')+(w.video?` data-video="${esc(rel(w.video))}"`:'')+(w.spin?` data-spin="${esc(rel(w.spin))}" data-frames="${+w.frames||36}"`:'')+(Array.isArray(w.images)&&w.images.length?` data-gallery="${esc(w.images.map(rel).join('|'))}"`:'');
   const m=String(w.size||'').match(/(\d+(?:[.,]\d+)?)\s*[x×]\s*(\d+(?:[.,]\d+)?)/i);
   const sc=m&&!w.video&&!w.image2&&!w.spin&&!w.grid?` scaled" style="--wcm:${parseFloat(m[1].replace(',','.'))};--hcm:${parseFloat(m[2].replace(',','.'))}`:'';
