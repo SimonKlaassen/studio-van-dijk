@@ -1299,6 +1299,17 @@
       "price": "€ 430",
       "fit": true,
       "home": 2
+    },
+    {
+      "title": "Landschap IV",
+      "title_en": "Landscape IV",
+      "category": "Schilderkunst",
+      "image": "img/schilderkunst/landschap-iv.webp",
+      "cutout": true,
+      "fit": true,
+      "status": "Beschikbaar",
+      "alt": "Gekreukt vel papier met diepblauwe en donkere verf en dikke witte verfstreken die als schuim over het vlak lopen",
+      "alt_en": "Crumpled sheet of paper with deep blue and dark paint and thick white brushstrokes running across it like foam"
     }
   ]
 }
