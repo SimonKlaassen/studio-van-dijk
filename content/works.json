@@ -1332,74 +1332,14 @@
       "group": "Algarve",
       "group_en": "Algarve",
       "grid": true,
-      "image": "img/fotografie/algarve/algarve-02.jpg",
-      "status": "Beschikbaar",
-      "alt": "Rotswand in een grot met drie torentjes van gestapelde stenen in regenbooglicht",
-      "alt_en": "Cave wall with three small cairns of stacked stones in rainbow light"
-    },
-    {
-      "title": "Algarve III",
-      "title_en": "Algarve III",
-      "category": "Fotografie",
-      "group": "Algarve",
-      "group_en": "Algarve",
-      "grid": true,
       "image": "img/fotografie/algarve/algarve-03.jpg",
       "status": "Beschikbaar",
       "alt": "Drie torentjes van gestapelde stenen voor een okergele rotswand",
       "alt_en": "Three small cairns of stacked stones in front of an ochre rock wall"
     },
     {
-      "title": "Algarve IV",
-      "title_en": "Algarve IV",
-      "category": "Fotografie",
-      "group": "Algarve",
-      "group_en": "Algarve",
-      "grid": true,
-      "image": "img/fotografie/algarve/algarve-04.jpg",
-      "status": "Beschikbaar",
-      "alt": "Okergele kliffen met grotten en een rijtje kleine gestapelde stenen",
-      "alt_en": "Ochre cliffs with caves and a row of small stacked stones"
-    },
-    {
-      "title": "Algarve V",
-      "title_en": "Algarve V",
-      "category": "Fotografie",
-      "group": "Algarve",
-      "group_en": "Algarve",
-      "grid": true,
-      "image": "img/fotografie/algarve/algarve-05.jpg",
-      "status": "Beschikbaar",
-      "alt": "Rode klif en kiezelstrand aan zee onder een grijze lucht",
-      "alt_en": "Red cliff and pebble beach by the sea under a grey sky"
-    },
-    {
-      "title": "Algarve VI",
-      "title_en": "Algarve VI",
-      "category": "Fotografie",
-      "group": "Algarve",
-      "group_en": "Algarve",
-      "grid": true,
-      "image": "img/fotografie/algarve/algarve-06.jpg",
-      "status": "Beschikbaar",
-      "alt": "Gestapelde stenen op een roze rots in de branding",
-      "alt_en": "Stacked stones on a pink rock in the surf"
-    },
-    {
-      "title": "Algarve VII",
-      "title_en": "Algarve VII",
-      "category": "Fotografie",
-      "group": "Algarve",
-      "group_en": "Algarve",
-      "grid": true,
-      "image": "img/fotografie/algarve/algarve-07.jpg",
-      "status": "Beschikbaar",
-      "alt": "Kiezelstrand met gestapelde stenen voor een turquoise zee",
-      "alt_en": "Pebble beach with stacked stones in front of a turquoise sea"
-    },
-    {
-      "title": "Algarve VIII",
-      "title_en": "Algarve VIII",
+      "title": "Algarve III",
+      "title_en": "Algarve III",
       "category": "Fotografie",
       "group": "Algarve",
       "group_en": "Algarve",
@@ -1410,8 +1350,32 @@
       "alt_en": "Red sandstone wall with a network of pale veins"
     },
     {
-      "title": "Algarve IX",
-      "title_en": "Algarve IX",
+      "title": "Algarve IV",
+      "title_en": "Algarve IV",
+      "category": "Fotografie",
+      "group": "Algarve",
+      "group_en": "Algarve",
+      "grid": true,
+      "image": "img/fotografie/algarve/algarve-07.jpg",
+      "status": "Beschikbaar",
+      "alt": "Kiezelstrand met gestapelde stenen voor een turquoise zee",
+      "alt_en": "Pebble beach with stacked stones in front of a turquoise sea"
+    },
+    {
+      "title": "Algarve V",
+      "title_en": "Algarve V",
+      "category": "Fotografie",
+      "group": "Algarve",
+      "group_en": "Algarve",
+      "grid": true,
+      "image": "img/fotografie/algarve/algarve-15.jpg",
+      "status": "Beschikbaar",
+      "alt": "Poreuze, verweerde rotswand in oker, grijs en wit",
+      "alt_en": "Porous weathered rock wall in ochre, grey and white"
+    },
+    {
+      "title": "Algarve VI",
+      "title_en": "Algarve VI",
       "category": "Fotografie",
       "group": "Algarve",
       "group_en": "Algarve",
@@ -1422,20 +1386,20 @@
       "alt_en": "Rock island in a calm sea in morning light"
     },
     {
-      "title": "Algarve X",
-      "title_en": "Algarve X",
+      "title": "Algarve VII",
+      "title_en": "Algarve VII",
       "category": "Fotografie",
       "group": "Algarve",
       "group_en": "Algarve",
       "grid": true,
-      "image": "img/fotografie/algarve/algarve-11.jpg",
+      "image": "img/fotografie/algarve/algarve-06.jpg",
       "status": "Beschikbaar",
-      "alt": "Okergele kalksteen met roze vlekken boven het zand",
-      "alt_en": "Ochre limestone with pink patches above the sand"
+      "alt": "Gestapelde stenen op een roze rots in de branding",
+      "alt_en": "Stacked stones on a pink rock in the surf"
     },
     {
-      "title": "Algarve XI",
-      "title_en": "Algarve XI",
+      "title": "Algarve VIII",
+      "title_en": "Algarve VIII",
       "category": "Fotografie",
       "group": "Algarve",
       "group_en": "Algarve",
@@ -1446,16 +1410,52 @@
       "alt_en": "Weathered limestone wall with a horizontal cleft"
     },
     {
+      "title": "Algarve IX",
+      "title_en": "Algarve IX",
+      "category": "Fotografie",
+      "group": "Algarve",
+      "group_en": "Algarve",
+      "grid": true,
+      "image": "img/fotografie/algarve/algarve-05.jpg",
+      "status": "Beschikbaar",
+      "alt": "Rode klif en kiezelstrand aan zee onder een grijze lucht",
+      "alt_en": "Red cliff and pebble beach by the sea under a grey sky"
+    },
+    {
+      "title": "Algarve X",
+      "title_en": "Algarve X",
+      "category": "Fotografie",
+      "group": "Algarve",
+      "group_en": "Algarve",
+      "grid": true,
+      "image": "img/fotografie/algarve/algarve-17.jpg",
+      "status": "Beschikbaar",
+      "alt": "Okergele rotswand met een spleet en invallend zonlicht",
+      "alt_en": "Ochre rock wall with a cleft and falling sunlight"
+    },
+    {
+      "title": "Algarve XI",
+      "title_en": "Algarve XI",
+      "category": "Fotografie",
+      "group": "Algarve",
+      "group_en": "Algarve",
+      "grid": true,
+      "image": "img/fotografie/algarve/algarve-16.jpg",
+      "status": "Beschikbaar",
+      "alt": "Donkere poreuze rotsblokken op lichte zandsteen",
+      "alt_en": "Dark porous rocks on pale sandstone"
+    },
+    {
       "title": "Algarve XII",
       "title_en": "Algarve XII",
       "category": "Fotografie",
       "group": "Algarve",
       "group_en": "Algarve",
       "grid": true,
-      "image": "img/fotografie/algarve/algarve-13.jpg",
+      "image": "img/fotografie/algarve/algarve-02.jpg",
       "status": "Beschikbaar",
-      "alt": "Tuin vol torentjes van gestapelde stenen",
-      "alt_en": "Garden full of cairns of stacked stones"
+      "alt": "Rotswand in een grot met drie torentjes van gestapelde stenen in regenbooglicht",
+      "alt_en": "Cave wall with three small cairns of stacked stones in rainbow light"
     },
     {
       "title": "Algarve XIII",
@@ -1476,10 +1476,10 @@
       "group": "Algarve",
       "group_en": "Algarve",
       "grid": true,
-      "image": "img/fotografie/algarve/algarve-15.jpg",
+      "image": "img/fotografie/algarve/algarve-13.jpg",
       "status": "Beschikbaar",
-      "alt": "Poreuze, verweerde rotswand in oker, grijs en wit",
-      "alt_en": "Porous weathered rock wall in ochre, grey and white"
+      "alt": "Tuin vol torentjes van gestapelde stenen",
+      "alt_en": "Garden full of cairns of stacked stones"
     },
     {
       "title": "Algarve XV",
@@ -1488,10 +1488,10 @@
       "group": "Algarve",
       "group_en": "Algarve",
       "grid": true,
-      "image": "img/fotografie/algarve/algarve-16.jpg",
+      "image": "img/fotografie/algarve/algarve-11.jpg",
       "status": "Beschikbaar",
-      "alt": "Donkere poreuze rotsblokken op lichte zandsteen",
-      "alt_en": "Dark porous rocks on pale sandstone"
+      "alt": "Okergele kalksteen met roze vlekken boven het zand",
+      "alt_en": "Ochre limestone with pink patches above the sand"
     },
     {
       "title": "Algarve XVI",
@@ -1500,10 +1500,10 @@
       "group": "Algarve",
       "group_en": "Algarve",
       "grid": true,
-      "image": "img/fotografie/algarve/algarve-17.jpg",
+      "image": "img/fotografie/algarve/algarve-04.jpg",
       "status": "Beschikbaar",
-      "alt": "Okergele rotswand met een spleet en invallend zonlicht",
-      "alt_en": "Ochre rock wall with a cleft and falling sunlight"
+      "alt": "Okergele kliffen met grotten en een rijtje kleine gestapelde stenen",
+      "alt_en": "Ochre cliffs with caves and a row of small stacked stones"
     }
   ]
 }
