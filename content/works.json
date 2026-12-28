@@ -1297,7 +1297,9 @@
       "home": 2,
       "pair": 1,
       "year": "2026",
-      "size": "70 × 100 cm"
+      "size": "70 × 100 cm",
+      "homelink": "Bekijk al het schilderwerk",
+      "homelink_en": "View all paintings"
     },
     {
       "title": "Landschap IV",
