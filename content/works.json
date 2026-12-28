@@ -208,7 +208,7 @@
       "image": "img/keramiek/slideshow/21.jpg",
       "alt": "Diavoorstelling van keramische kopjes en schalen van Merel van Dijk",
       "alt_en": "Slideshow of ceramic bowls and dishes by Merel van Dijk",
-      "home": true
+      "home": 1
     },
     {
       "title": "Schaal",
@@ -1297,7 +1297,8 @@
       "alt": "Golvend vel zilverfolie met witte en grijze penseelstreken en in het midden verfrommelde, glanzende folie",
       "alt_en": "Undulating sheet of silver foil with white and grey brushstrokes and crumpled, shiny foil in the centre",
       "price": "€ 430",
-      "fit": true
+      "fit": true,
+      "home": 2
     }
   ]
 }

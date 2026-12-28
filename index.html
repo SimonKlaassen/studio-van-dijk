@@ -508,11 +508,11 @@ const priceTxt=p=>(!p||p==='Op aanvraag')?tr('on_request'):p;
 function workHTML(w){
   if(Array.isArray(w.slides)&&w.slides.length){const cat=CATS[w.category]||'keramiek';
     const alt=L(w,'alt')||'';const imgs=w.slides.map((u,i)=>`<img src="${esc(rel(u))}?v=${IMGV}" alt="${i?'':esc(alt)}" ${i>1?'loading="lazy" ':''}decoding="async" class="${i?'':'on'}">`).join('');
-    return `<figure class="work slideshow" ${w.home?'data-home="1" ':''}data-cat="${cat}" data-t="${esc(L(w,'title')||'')}"><div class="ss" aria-roledescription="carousel" aria-label="${esc(alt)}">${imgs}<button type="button" class="ssb prev" aria-label="${LANG==='en'?'Previous':'Vorige'}"><svg viewBox="0 0 12 22" width="12" height="22" aria-hidden="true"><path d="M10 2 2 11l8 9" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button><button type="button" class="ssb next" aria-label="${LANG==='en'?'Next':'Volgende'}"><svg viewBox="0 0 12 22" width="12" height="22" aria-hidden="true"><path d="m2 2 8 9-8 9" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button><span class="ssn">1 / ${w.slides.length}</span></div><a class="sslink" href="#keramiek"><span class="nl">Bekijk alle keramiek</span><span class="en">View all ceramics</span> →</a></figure>`;}
+    return `<figure class="work slideshow" ${w.home?`data-home="1" data-ho="${+w.home||9}" `:''}data-cat="${cat}" data-t="${esc(L(w,'title')||'')}"><div class="ss" aria-roledescription="carousel" aria-label="${esc(alt)}">${imgs}<button type="button" class="ssb prev" aria-label="${LANG==='en'?'Previous':'Vorige'}"><svg viewBox="0 0 12 22" width="12" height="22" aria-hidden="true"><path d="M10 2 2 11l8 9" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button><button type="button" class="ssb next" aria-label="${LANG==='en'?'Next':'Volgende'}"><svg viewBox="0 0 12 22" width="12" height="22" aria-hidden="true"><path d="m2 2 8 9-8 9" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button><span class="ssn">1 / ${w.slides.length}</span></div><a class="sslink" href="#keramiek"><span class="nl">Bekijk alle keramiek</span><span class="en">View all ceramics</span> →</a></figure>`;}
   const cat=CATS[w.category]||'schilderkunst',sold=w.status==='Verkocht',catLbl=tr('cat_'+cat);
   w={...w,title:L(w,'title'),technique:L(w,'technique'),alt:L(w,'alt'),category:catLbl,price:priceTxt(w.price)};
   const right=sold?esc(tr('sold')):'';
-  const data=`${w.home?'data-home="1" ':''}data-cat="${cat}" data-catlabel="${esc(w.category)}" data-tech="${esc(w.technique)}" data-size="${esc(w.size||'')}" data-year="${esc(w.year||'')}" data-t="${esc(w.title)}" data-price="${esc(w.price||'Op aanvraag')}" data-status="${esc(w.status||'Beschikbaar')}"`;
+  const data=`${w.home?`data-home="1" data-ho="${+w.home||9}" `:''}data-cat="${cat}" data-catlabel="${esc(w.category)}" data-tech="${esc(w.technique)}" data-size="${esc(w.size||'')}" data-year="${esc(w.year||'')}" data-t="${esc(w.title)}" data-price="${esc(w.price||'Op aanvraag')}" data-status="${esc(w.status||'Beschikbaar')}"`;
   let media;
   if(w.video){const v=`<video data-src="${esc(rel(w.video))}" ${w.image?`poster="${esc(rel(w.image))}"`:''} muted loop playsinline autoplay preload="metadata" aria-label="${esc(w.alt||w.title)}"></video>`;media=w.image2?`<span class="duo">${v}<img src="${esc(rel(w.image2))}" alt="" loading="lazy" decoding="async"></span>`:v;}
   else if(w.image2){media=`<span class="duo"><img src="${esc(rel(w.image))}" alt="${esc(w.alt||w.title)}" loading="lazy" decoding="async"><img src="${esc(rel(w.image2))}" alt="" loading="lazy" decoding="async"></span>`;}
@@ -538,7 +538,7 @@ function route(){
   // Front page shows no works; a category shows its works side by side under its heading
   // Works marked 'home' are shown on the front page
   const home=!cat&&(!h||h==='alles');
-  works.forEach(w=>{w.hidden=home?!w.dataset.home:(!cat||w.dataset.cat!==cat);});
+  works.forEach(w=>{w.hidden=home?!w.dataset.home:(!cat||w.dataset.cat!==cat);w.style.order=home&&w.dataset.ho?w.dataset.ho:'';});
   document.getElementById('row').classList.toggle('home',home);
   document.querySelectorAll('.rowbreak,.subhead').forEach(s=>{s.hidden=s.dataset.cat!==cat;});
   document.getElementById('champMore').hidden=cat!=='champagne';
