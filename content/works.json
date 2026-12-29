@@ -1599,11 +1599,12 @@
       "group_en": "Samarra",
       "video": "vid/samarra-zee.mp4",
       "image": "vid/samarra-zee.jpg",
-      "status": "Beschikbaar",
+      "status": "",
       "alt": "Video van de zee bij Samarra",
       "alt_en": "Video of the sea at Samarra",
       "wide": true,
-      "nocap": true
+      "nocap": true,
+      "static": true
     },
     {
       "title": "Samarra I",
