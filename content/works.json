@@ -383,24 +383,6 @@
       "group_en": "Samarra"
     },
     {
-      "title": "Kopje X",
-      "title_en": "Bowl X",
-      "category": "Keramiek",
-      "image": "img/experiment/kopje-08/00.jpg",
-      "grid": true,
-      "technique": "Keramiek, geglazuurd",
-      "technique_en": "Glazed ceramics",
-      "year": "2026",
-      "price": "€ 55",
-      "status": "Beschikbaar",
-      "alt": "Keramisch licht geglazuurd kopje met putjes en een rood steentje",
-      "alt_en": "Ceramic pale glazed bowl with hollows and a small red stone",
-      "spin": "img/experiment/kopje-08",
-      "frames": 36,
-      "group": "Samarra",
-      "group_en": "Samarra"
-    },
-    {
       "category": "Keramiek",
       "grid": true,
       "technique": "Keramiek, geglazuurd",
