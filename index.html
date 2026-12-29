@@ -278,7 +278,7 @@ html[lang="nl"] .en,html[lang="en"] .nl{display:none}
 /* 'wide': shown at the full width of the column, whatever its shape */
 .row .work.wide{flex-basis:100%}
 .row .work.nocap figcaption{display:none}
-.row .work.static,.row .work.static *{pointer-events:none!important;cursor:default!important}
+.row .work.static,.row .work.static *{cursor:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='40' height='40'%3E%3Cpath d='M20 4v32M4 20h32' stroke='%23ece8e1' stroke-width='1.2'/%3E%3C/svg%3E") 20 20, crosshair!important}
 .row .work.slideshow{flex:0 0 100%;margin:0 0 2.4rem!important}
 .ss{position:relative;width:100%;aspect-ratio:3/2;max-height:calc(100svh - 8rem);overflow:hidden;background:transparent}
 .ss img{position:absolute;inset:0;width:100%!important;height:100%!important;max-height:none!important;object-fit:cover;opacity:0;transition:opacity .9s ease}
@@ -674,7 +674,7 @@ document.addEventListener('keydown',e=>{if((e.metaKey||e.ctrlKey)&&['s','p'].inc
 const buy=document.getElementById('buy'),f=document.getElementById('bForm'),done=document.getElementById('bDone'),bBuy=document.getElementById('bBuy');
 let last=null;
 document.getElementById('wall').addEventListener('click',e=>{
-  const btnEl=e.target.closest('.work > button');if(!btnEl)return;const w=btnEl.parentElement;
+  const btnEl=e.target.closest('.work > button');if(!btnEl||btnEl.parentElement.classList.contains('static'))return;const w=btnEl.parentElement;
   last=btnEl;
   const im=w.querySelector('img'),bI=document.getElementById('bImg'),bV=document.getElementById('bVid');
   bI.classList.toggle('cutout',w.classList.contains('cutout'));
