@@ -1394,26 +1394,14 @@
       "group": "Adraga",
       "group_en": "Adraga",
       "grid": true,
-      "image": "img/fotografie/adraga/adraga-07.jpg",
-      "status": "Beschikbaar",
-      "alt": "Puntige donkere rots in de mist, staand",
-      "alt_en": "Pointed dark rock in the fog, portrait"
-    },
-    {
-      "title": "Adraga VIII",
-      "title_en": "Adraga VIII",
-      "category": "Fotografie",
-      "group": "Adraga",
-      "group_en": "Adraga",
-      "grid": true,
       "image": "img/fotografie/adraga/adraga-08.jpg",
       "status": "Beschikbaar",
       "alt": "Puntige donkere rotsen op nat zand",
       "alt_en": "Pointed dark rocks on wet sand"
     },
     {
-      "title": "Adraga IX",
-      "title_en": "Adraga IX",
+      "title": "Adraga VIII",
+      "title_en": "Adraga VIII",
       "category": "Fotografie",
       "group": "Adraga",
       "group_en": "Adraga",
@@ -1424,8 +1412,8 @@
       "alt_en": "Crevice in the rock with gooseneck barnacles and mussels"
     },
     {
-      "title": "Adraga X",
-      "title_en": "Adraga X",
+      "title": "Adraga IX",
+      "title_en": "Adraga IX",
       "category": "Fotografie",
       "group": "Adraga",
       "group_en": "Adraga",
@@ -1436,8 +1424,8 @@
       "alt_en": "Grey and orange boulders on a misty slope"
     },
     {
-      "title": "Adraga XI",
-      "title_en": "Adraga XI",
+      "title": "Adraga X",
+      "title_en": "Adraga X",
       "category": "Fotografie",
       "group": "Adraga",
       "group_en": "Adraga",
@@ -1448,8 +1436,8 @@
       "alt_en": "Barnacles and limpets on dark rock"
     },
     {
-      "title": "Adraga XII",
-      "title_en": "Adraga XII",
+      "title": "Adraga XI",
+      "title_en": "Adraga XI",
       "category": "Fotografie",
       "group": "Adraga",
       "group_en": "Adraga",
@@ -1460,8 +1448,8 @@
       "alt_en": "Figure of moss, seaweed and mussels on grey rock"
     },
     {
-      "title": "Adraga XIII",
-      "title_en": "Adraga XIII",
+      "title": "Adraga XII",
+      "title_en": "Adraga XII",
       "category": "Fotografie",
       "group": "Adraga",
       "group_en": "Adraga",
@@ -1472,8 +1460,8 @@
       "alt_en": "Dark rock wall rising into the fog"
     },
     {
-      "title": "Adraga XIV",
-      "title_en": "Adraga XIV",
+      "title": "Adraga XIII",
+      "title_en": "Adraga XIII",
       "category": "Fotografie",
       "group": "Adraga",
       "group_en": "Adraga",
@@ -1484,8 +1472,8 @@
       "alt_en": "Fisherman on the beach in the fog"
     },
     {
-      "title": "Adraga XV",
-      "title_en": "Adraga XV",
+      "title": "Adraga XIV",
+      "title_en": "Adraga XIV",
       "category": "Fotografie",
       "group": "Adraga",
       "group_en": "Adraga",
@@ -1496,8 +1484,8 @@
       "alt_en": "Cleft in pale rock with mussels"
     },
     {
-      "title": "Adraga XVI",
-      "title_en": "Adraga XVI",
+      "title": "Adraga XV",
+      "title_en": "Adraga XV",
       "category": "Fotografie",
       "group": "Adraga",
       "group_en": "Adraga",
@@ -1508,8 +1496,8 @@
       "alt_en": "Barnacles, limpets and mussels on grey rock"
     },
     {
-      "title": "Adraga XVII",
-      "title_en": "Adraga XVII",
+      "title": "Adraga XVI",
+      "title_en": "Adraga XVI",
       "category": "Fotografie",
       "group": "Adraga",
       "group_en": "Adraga",
@@ -1520,8 +1508,8 @@
       "alt_en": "Mussels and seaweed along a crack between rocks"
     },
     {
-      "title": "Adraga XVIII",
-      "title_en": "Adraga XVIII",
+      "title": "Adraga XVII",
+      "title_en": "Adraga XVII",
       "category": "Fotografie",
       "group": "Adraga",
       "group_en": "Adraga",
@@ -1532,8 +1520,8 @@
       "alt_en": "Honeycomb worm reef among mussels and seaweed"
     },
     {
-      "title": "Adraga XIX",
-      "title_en": "Adraga XIX",
+      "title": "Adraga XVIII",
+      "title_en": "Adraga XVIII",
       "category": "Fotografie",
       "group": "Adraga",
       "group_en": "Adraga",
@@ -1544,8 +1532,8 @@
       "alt_en": "Rock wall covered in mussels and seaweed by the surf"
     },
     {
-      "title": "Adraga XX",
-      "title_en": "Adraga XX",
+      "title": "Adraga XIX",
+      "title_en": "Adraga XIX",
       "category": "Fotografie",
       "group": "Adraga",
       "group_en": "Adraga",
@@ -1556,8 +1544,8 @@
       "alt_en": "Barnacles, seaweed and mussels on rock"
     },
     {
-      "title": "Adraga XXI",
-      "title_en": "Adraga XXI",
+      "title": "Adraga XX",
+      "title_en": "Adraga XX",
       "category": "Fotografie",
       "group": "Adraga",
       "group_en": "Adraga",
@@ -1568,8 +1556,8 @@
       "alt_en": "Rock covered in mussels below a grey wall"
     },
     {
-      "title": "Adraga XXII",
-      "title_en": "Adraga XXII",
+      "title": "Adraga XXI",
+      "title_en": "Adraga XXI",
       "category": "Fotografie",
       "group": "Adraga",
       "group_en": "Adraga",
@@ -1580,8 +1568,8 @@
       "alt_en": "Crevice between pale rocks with strands of mussels"
     },
     {
-      "title": "Adraga XXIII",
-      "title_en": "Adraga XXIII",
+      "title": "Adraga XXII",
+      "title_en": "Adraga XXII",
       "category": "Fotografie",
       "group": "Adraga",
       "group_en": "Adraga",
@@ -1592,8 +1580,8 @@
       "alt_en": "Dark rock peak vanishing into the fog"
     },
     {
-      "title": "Adraga XXIV",
-      "title_en": "Adraga XXIV",
+      "title": "Adraga XXIII",
+      "title_en": "Adraga XXIII",
       "category": "Fotografie",
       "group": "Adraga",
       "group_en": "Adraga",
@@ -1604,8 +1592,8 @@
       "alt_en": "Layered dark rock wall above the sand in the fog"
     },
     {
-      "title": "Adraga XXV",
-      "title_en": "Adraga XXV",
+      "title": "Adraga XXIV",
+      "title_en": "Adraga XXIV",
       "category": "Fotografie",
       "group": "Adraga",
       "group_en": "Adraga",
