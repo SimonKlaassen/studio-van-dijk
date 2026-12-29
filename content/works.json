@@ -1602,7 +1602,8 @@
       "status": "Beschikbaar",
       "alt": "Video van de zee bij Samarra",
       "alt_en": "Video of the sea at Samarra",
-      "wide": true
+      "wide": true,
+      "nocap": true
     },
     {
       "title": "Samarra I",

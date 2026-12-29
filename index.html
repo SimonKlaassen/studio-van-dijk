@@ -277,6 +277,7 @@ html[lang="nl"] .en,html[lang="en"] .nl{display:none}
 
 /* 'wide': shown at the full width of the column, whatever its shape */
 .row .work.wide{flex-basis:100%}
+.row .work.nocap figcaption{display:none}
 .row .work.slideshow{flex:0 0 100%;margin:0 0 2.4rem!important}
 .ss{position:relative;width:100%;aspect-ratio:3/2;max-height:calc(100svh - 8rem);overflow:hidden;background:transparent}
 .ss img{position:absolute;inset:0;width:100%!important;height:100%!important;max-height:none!important;object-fit:cover;opacity:0;transition:opacity .9s ease}
@@ -529,7 +530,7 @@ function workHTML(w){
   const extra=(w.image2?` data-img2="${esc(rel(w.image2))}"`:'')+(w.video?` data-video="${esc(rel(w.video))}"`:'')+(w.spin?` data-spin="${esc(rel(w.spin))}" data-frames="${+w.frames||36}"`:'')+(Array.isArray(w.images)&&w.images.length?` data-gallery="${esc(w.images.map(rel).join('|'))}"`:'');
   const m=String(w.size||'').match(/(\d+(?:[.,]\d+)?)\s*[x×]\s*(\d+(?:[.,]\d+)?)/i);
   const sc=m&&!w.video&&!w.image2&&!w.spin&&!w.grid?` scaled" style="--wcm:${parseFloat(m[1].replace(',','.'))};--hcm:${parseFloat(m[2].replace(',','.'))}`:'';
-  return `<figure class="work${w.featured?' feat':''}${w.wide?' wide':''}${w.fit?' fit':''}${w.pair?' pair':''}${w.cutout?' cutout':''}${w.grid?' grid':''}${sc}" ${data}${extra}><button type="button" aria-label="${esc(w.title)}, ${tr(sold?'view':'view_buy')}">${media}</button><figcaption><span>${esc(w.title)}${w.year?`<span class="yr">, ${esc(w.year)}</span>`:''}</span><span>${right}</span></figcaption>${w.homelink?`<a class="sslink" href="#${CATS[w.category]||''}"><span class="nl">${esc(w.homelink)}</span><span class="en">${esc(w.homelink_en||w.homelink)}</span> →</a>`:''}</figure>`;
+  return `<figure class="work${w.featured?' feat':''}${w.wide?' wide':''}${w.fit?' fit':''}${w.pair?' pair':''}${w.cutout?' cutout':''}${w.grid?' grid':''}${w.nocap?' nocap':''}${sc}" ${data}${extra}><button type="button" aria-label="${esc(w.title)}, ${tr(sold?'view':'view_buy')}">${media}</button><figcaption><span>${esc(w.title)}${w.year?`<span class="yr">, ${esc(w.year)}</span>`:''}</span><span>${right}</span></figcaption>${w.homelink?`<a class="sslink" href="#${CATS[w.category]||''}"><span class="nl">${esc(w.homelink)}</span><span class="en">${esc(w.homelink_en||w.homelink)}</span> →</a>`:''}</figure>`;
 }
 function ssGo(ss,d){const im=[...ss.querySelectorAll('img')];let i=im.findIndex(x=>x.classList.contains('on'));im[i].classList.remove('on');i=(i+d+im.length)%im.length;im[i].classList.add('on');
   const n=im[(i+1)%im.length];if(n.loading==='lazy')n.loading='eager';ss.querySelector('.ssn').textContent=(i+1)+' / '+im.length;}
