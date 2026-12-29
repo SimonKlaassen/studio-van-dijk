@@ -1685,26 +1685,14 @@
       "group": "Samarra",
       "group_en": "Samarra",
       "grid": true,
-      "image": "img/fotografie/samarra/samarra-03.jpg",
-      "status": "Beschikbaar",
-      "alt": "Schuim en zeewier op een vlakke rots aan zee",
-      "alt_en": "Foam and seaweed on a flat rock by the sea"
-    },
-    {
-      "title": "Samarra VIII",
-      "title_en": "Samarra VIII",
-      "category": "Fotografie",
-      "group": "Samarra",
-      "group_en": "Samarra",
-      "grid": true,
       "image": "img/fotografie/samarra/samarra-22.jpg",
       "status": "Beschikbaar",
       "alt": "Oude molen in een groen dal",
       "alt_en": "Old mill in a green valley"
     },
     {
-      "title": "Samarra IX",
-      "title_en": "Samarra IX",
+      "title": "Samarra VIII",
+      "title_en": "Samarra VIII",
       "category": "Fotografie",
       "group": "Samarra",
       "group_en": "Samarra",
@@ -1715,8 +1703,8 @@
       "alt_en": "Flowing water between heaps of kelp"
     },
     {
-      "title": "Samarra X",
-      "title_en": "Samarra X",
+      "title": "Samarra IX",
+      "title_en": "Samarra IX",
       "category": "Fotografie",
       "group": "Samarra",
       "group_en": "Samarra",
@@ -1727,8 +1715,8 @@
       "alt_en": "Jagged rock with mussels and a bay"
     },
     {
-      "title": "Samarra XI",
-      "title_en": "Samarra XI",
+      "title": "Samarra X",
+      "title_en": "Samarra X",
       "category": "Fotografie",
       "group": "Samarra",
       "group_en": "Samarra",
@@ -1739,8 +1727,8 @@
       "alt_en": "Wave foaming over a rock with seaweed"
     },
     {
-      "title": "Samarra XII",
-      "title_en": "Samarra XII",
+      "title": "Samarra XI",
+      "title_en": "Samarra XI",
       "category": "Fotografie",
       "group": "Samarra",
       "group_en": "Samarra",
@@ -1751,8 +1739,8 @@
       "alt_en": "Pebbles between mossy rocks"
     },
     {
-      "title": "Samarra XIII",
-      "title_en": "Samarra XIII",
+      "title": "Samarra XII",
+      "title_en": "Samarra XII",
       "category": "Fotografie",
       "group": "Samarra",
       "group_en": "Samarra",
@@ -1763,8 +1751,8 @@
       "alt_en": "Kelp on wet sand below a slope, portrait"
     },
     {
-      "title": "Samarra XIV",
-      "title_en": "Samarra XIV",
+      "title": "Samarra XIII",
+      "title_en": "Samarra XIII",
       "category": "Fotografie",
       "group": "Samarra",
       "group_en": "Samarra",
@@ -1775,8 +1763,8 @@
       "alt_en": "Turquoise wave between rocks with mussels"
     },
     {
-      "title": "Samarra XV",
-      "title_en": "Samarra XV",
+      "title": "Samarra XIV",
+      "title_en": "Samarra XIV",
       "category": "Fotografie",
       "group": "Samarra",
       "group_en": "Samarra",
@@ -1787,8 +1775,8 @@
       "alt_en": "Golden seaweed under water from above"
     },
     {
-      "title": "Samarra XVI",
-      "title_en": "Samarra XVI",
+      "title": "Samarra XV",
+      "title_en": "Samarra XV",
       "category": "Fotografie",
       "group": "Samarra",
       "group_en": "Samarra",
@@ -1799,8 +1787,8 @@
       "alt_en": "Rocky bay with turquoise water"
     },
     {
-      "title": "Samarra XVII",
-      "title_en": "Samarra XVII",
+      "title": "Samarra XVI",
+      "title_en": "Samarra XVI",
       "category": "Fotografie",
       "group": "Samarra",
       "group_en": "Samarra",
@@ -1811,8 +1799,8 @@
       "alt_en": "Clumps of brown seaweed on a flooded rock platform"
     },
     {
-      "title": "Samarra XVIII",
-      "title_en": "Samarra XVIII",
+      "title": "Samarra XVII",
+      "title_en": "Samarra XVII",
       "category": "Fotografie",
       "group": "Samarra",
       "group_en": "Samarra",
@@ -1823,8 +1811,8 @@
       "alt_en": "Shallow pool with kelp below layered rocks"
     },
     {
-      "title": "Samarra XIX",
-      "title_en": "Samarra XIX",
+      "title": "Samarra XVIII",
+      "title_en": "Samarra XVIII",
       "category": "Fotografie",
       "group": "Samarra",
       "group_en": "Samarra",
@@ -1835,8 +1823,8 @@
       "alt_en": "Rock with mussels in front of a turquoise bay"
     },
     {
-      "title": "Samarra XX",
-      "title_en": "Samarra XX",
+      "title": "Samarra XIX",
+      "title_en": "Samarra XIX",
       "category": "Fotografie",
       "group": "Samarra",
       "group_en": "Samarra",
@@ -1847,8 +1835,8 @@
       "alt_en": "Kelp on wet sand in front of boulders, portrait"
     },
     {
-      "title": "Samarra XXI",
-      "title_en": "Samarra XXI",
+      "title": "Samarra XX",
+      "title_en": "Samarra XX",
       "category": "Fotografie",
       "group": "Samarra",
       "group_en": "Samarra",
@@ -1859,8 +1847,8 @@
       "alt_en": "White wave over a rock platform with seaweed"
     },
     {
-      "title": "Samarra XXII",
-      "title_en": "Samarra XXII",
+      "title": "Samarra XXI",
+      "title_en": "Samarra XXI",
       "category": "Fotografie",
       "group": "Samarra",
       "group_en": "Samarra",
@@ -1871,8 +1859,8 @@
       "alt_en": "Kelp and stones in shallow water"
     },
     {
-      "title": "Samarra XXIII",
-      "title_en": "Samarra XXIII",
+      "title": "Samarra XXII",
+      "title_en": "Samarra XXII",
       "category": "Fotografie",
       "group": "Samarra",
       "group_en": "Samarra",
@@ -1883,8 +1871,8 @@
       "alt_en": "Wave over rocks with honeycomb worm reef and mussels"
     },
     {
-      "title": "Samarra XXIV",
-      "title_en": "Samarra XXIV",
+      "title": "Samarra XXIII",
+      "title_en": "Samarra XXIII",
       "category": "Fotografie",
       "group": "Samarra",
       "group_en": "Samarra",
@@ -1895,8 +1883,8 @@
       "alt_en": "Flowing water between kelp in front of a rock wall"
     },
     {
-      "title": "Samarra XXV",
-      "title_en": "Samarra XXV",
+      "title": "Samarra XXIV",
+      "title_en": "Samarra XXIV",
       "category": "Fotografie",
       "group": "Samarra",
       "group_en": "Samarra",
