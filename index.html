@@ -145,7 +145,7 @@ input::placeholder,textarea::placeholder{color:#4f4a45}
 .spec dt{display:none}
 .spec dt{color:var(--quiet)}
 .spec dd{margin:0}
-.buy .askrow{display:flex;justify-content:center;width:100%;margin:.4rem 0 .2rem}
+.buy .askrow{display:flex;align-items:center;margin:0}
 .buy .askrow[hidden]{display:none}
 .buy .ask{all:unset;cursor:pointer;display:inline-block;font-family:var(--sans);font-size:.64rem;font-weight:400;text-transform:uppercase;letter-spacing:.22em;color:#141312;border:1px solid #141312;padding:.6rem 1.15rem;margin-top:.2rem;transition:background .35s ease,color .35s ease,letter-spacing .35s ease}
 .buy .ask:hover,.buy .ask:focus-visible{background:#141312;color:#fbfaf8;letter-spacing:.27em}
@@ -284,6 +284,22 @@ html[lang="nl"] .en,html[lang="en"] .nl{display:none}
 /* 'wide': shown at the full width of the column, whatever its shape */
 .row .work.wide{flex-basis:100%}
 .row .work.nocap figcaption{display:none}
+/* Champagne: chique editorial raster */
+.row:has(.work[data-cat="champagne"]:not([hidden])){display:grid;grid-template-columns:repeat(6,1fr);gap:1.6rem;align-items:start}
+.row:has(.work[data-cat="champagne"]:not([hidden])) > :not(.work){grid-column:1/-1}
+.row .work[data-cat="champagne"]{grid-column:span 2;margin:0!important;min-width:0}
+.row .work[data-cat="champagne"][hidden]{display:none}
+.row .work[data-cat="champagne"] > button{display:block;width:100%;line-height:0}
+.row .work[data-cat="champagne"] img{display:block;width:100%!important;height:auto!important;max-width:none!important;max-height:none!important;aspect-ratio:4/5;object-fit:cover}
+.row .work.hero[data-cat="champagne"]{grid-column:span 4;grid-row:span 2;align-self:stretch!important;display:block!important}
+.row .work.hero[data-cat="champagne"]{position:relative}.row .work.hero[data-cat="champagne"] > button{position:absolute;inset:0;height:100%}
+.row .work.hero[data-cat="champagne"] img{height:100%!important;aspect-ratio:auto}
+.row .work.half[data-cat="champagne"]{grid-column:span 3}
+.row .work.half[data-cat="champagne"] img{aspect-ratio:6/5}
+@media (max-width:820px){.row .work.hero[data-cat="champagne"] > button{position:static}.row .work.half[data-cat="champagne"] + .work.half[data-cat="champagne"]{grid-column:1/-1}.row .work.half[data-cat="champagne"] + .work.half[data-cat="champagne"] img{aspect-ratio:6/5}.row:has(.work[data-cat="champagne"]:not([hidden])){grid-template-columns:repeat(2,1fr);gap:.6rem}
+ .row .work[data-cat="champagne"],.row .work.half[data-cat="champagne"]{grid-column:span 1}.row .work.half[data-cat="champagne"] img{aspect-ratio:4/5}
+ .row .work.hero[data-cat="champagne"]{grid-column:1/-1;grid-row:auto}.row .work.hero[data-cat="champagne"] img{height:auto!important;aspect-ratio:4/5}}
+
 .row .work[data-cat="champagne"] figcaption{display:none}
 .catview:has(.work[data-cat="fotografie"]:not([hidden])) #catHead{display:none}
 .row .work.static,.row .work.static *{cursor:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='40' height='40'%3E%3Cpath d='M20 4v32M4 20h32' stroke='%23ece8e1' stroke-width='1.2'/%3E%3C/svg%3E") 20 20, crosshair!important}
@@ -457,13 +473,12 @@ html[lang="nl"] .en,html[lang="en"] .nl{display:none}
       <button class="wnav prev" type="button" id="wPrev" aria-label="Vorig werk">‹</button><button class="wnav next" type="button" id="wNext" aria-label="Volgend werk">›</button>
       <h2 id="bTitle"></h2>
       <dl class="spec">
-        <dt data-i18n="d_cat">Categorie</dt><dd id="bCat"></dd>
+        <dt data-i18n="d_cat">Categorie</dt><dd id="bCat"></dd><dd class="askrow" id="bAsk" hidden></dd>
         <dt data-i18n="d_tech">Techniek</dt><dd id="bTech"></dd>
         <dt data-i18n="d_size" id="bSizeL">Afmetingen</dt><dd id="bSize"></dd>
         <dt data-i18n="d_year" id="bYearL">Jaar</dt><dd id="bYear"></dd>
         <dt data-i18n="d_price" id="bPriceL">Prijs</dt><dd id="bPrice">Op aanvraag</dd>
       </dl>
-      <div class="askrow" id="bAsk" hidden></div>
       <button class="btn" type="button" id="bBuy" data-i18n="buy">Dit werk kopen</button>
       <form id="bForm" hidden>
         <label for="bName"><span data-i18n="f_name">Naam</span><input id="bName" required autocomplete="name"></label>
@@ -541,7 +556,7 @@ function workHTML(w){
   const extra=(w.image2?` data-img2="${esc(rel(w.image2))}"`:'')+(w.video?` data-video="${esc(rel(w.video))}"`:'')+(w.spin?` data-spin="${esc(rel(w.spin))}" data-frames="${+w.frames||36}"`:'')+(Array.isArray(w.images)&&w.images.length?` data-gallery="${esc(w.images.map(rel).join('|'))}"`:'');
   const m=String(w.size||'').match(/(\d+(?:[.,]\d+)?)\s*[x×]\s*(\d+(?:[.,]\d+)?)/i);
   const sc=m&&!w.video&&!w.image2&&!w.spin&&!w.grid?` scaled" style="--wcm:${parseFloat(m[1].replace(',','.'))};--hcm:${parseFloat(m[2].replace(',','.'))}`:'';
-  return `<figure class="work${w.featured?' feat':''}${w.wide?' wide':''}${w.fit?' fit':''}${w.pair?' pair':''}${w.pairstart?' pair-start':''}${w.cutout?' cutout':''}${w.grid?' grid':''}${w.nocap?' nocap':''}${w.static?' static':''}${sc}" ${data}${extra}><button type="button" aria-label="${esc(w.title)}, ${tr(sold?'view':'view_buy')}">${media}</button><figcaption><span>${esc(w.title)}${w.year?`<span class="yr">, ${esc(w.year)}</span>`:''}</span><span>${right}</span></figcaption>${w.homelink?`<a class="sslink" href="#${CATS[w.category]||''}"><span class="nl">${esc(w.homelink)}</span><span class="en">${esc(w.homelink_en||w.homelink)}</span> →</a>`:''}</figure>`;
+  return `<figure class="work${w.featured?' feat':''}${w.wide?' wide':''}${w.fit?' fit':''}${w.pair?' pair':''}${w.pairstart?' pair-start':''}${w.hero?' hero':''}${w.half?' half':''}${w.cutout?' cutout':''}${w.grid?' grid':''}${w.nocap?' nocap':''}${w.static?' static':''}${sc}" ${data}${extra}><button type="button" aria-label="${esc(w.title)}, ${tr(sold?'view':'view_buy')}">${media}</button><figcaption><span>${esc(w.title)}${w.year?`<span class="yr">, ${esc(w.year)}</span>`:''}</span><span>${right}</span></figcaption>${w.homelink?`<a class="sslink" href="#${CATS[w.category]||''}"><span class="nl">${esc(w.homelink)}</span><span class="en">${esc(w.homelink_en||w.homelink)}</span> →</a>`:''}</figure>`;
 }
 function ssGo(ss,d){const im=[...ss.querySelectorAll('img')];let i=im.findIndex(x=>x.classList.contains('on'));im[i].classList.remove('on');i=(i+d+im.length)%im.length;im[i].classList.add('on');
   const n=im[(i+1)%im.length];if(n.loading==='lazy')n.loading='eager';ss.querySelector('.ssn').textContent=(i+1)+' / '+im.length;}
