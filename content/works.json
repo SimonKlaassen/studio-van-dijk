@@ -1600,10 +1600,10 @@
       "group": "Samarra",
       "group_en": "Samarra",
       "grid": true,
-      "image": "img/fotografie/samarra/samarra-01.jpg",
+      "image": "img/fotografie/samarra/samarra-25.jpg",
       "status": "Beschikbaar",
-      "alt": "Golvend zeewier onder helder water met schuim",
-      "alt_en": "Swaying seaweed under clear water with foam"
+      "alt": "Ondiepe poel met kelp onder gelaagde rotsen",
+      "alt_en": "Shallow pool with kelp below layered rocks"
     },
     {
       "title": "Samarra III",
@@ -1612,26 +1612,14 @@
       "group": "Samarra",
       "group_en": "Samarra",
       "grid": true,
-      "image": "img/fotografie/samarra/samarra-09.jpg",
+      "image": "img/fotografie/samarra/samarra-26.jpg",
       "status": "Beschikbaar",
-      "alt": "Glanzend aangespoeld kelp voor een rotswand",
-      "alt_en": "Shiny washed-up kelp in front of a rock wall"
+      "alt": "Rots met mosselen voor een turquoise baai",
+      "alt_en": "Rock with mussels in front of a turquoise bay"
     },
     {
       "title": "Samarra IV",
       "title_en": "Samarra IV",
-      "category": "Fotografie",
-      "group": "Samarra",
-      "group_en": "Samarra",
-      "grid": true,
-      "image": "img/fotografie/samarra/samarra-16.jpg",
-      "status": "Beschikbaar",
-      "alt": "Uitgesleten rots vol mosselen voor de zee",
-      "alt_en": "Eroded rock full of mussels in front of the sea"
-    },
-    {
-      "title": "Samarra V",
-      "title_en": "Samarra V",
       "category": "Fotografie",
       "group": "Samarra",
       "group_en": "Samarra",
@@ -1642,44 +1630,32 @@
       "alt_en": "Wave splashing against a rock covered in mussels"
     },
     {
+      "title": "Samarra V",
+      "title_en": "Samarra V",
+      "category": "Fotografie",
+      "group": "Samarra",
+      "group_en": "Samarra",
+      "grid": true,
+      "image": "img/fotografie/samarra/samarra-21.jpg",
+      "status": "Beschikbaar",
+      "alt": "Rotsige baai met turquoise water",
+      "alt_en": "Rocky bay with turquoise water"
+    },
+    {
       "title": "Samarra VI",
       "title_en": "Samarra VI",
       "category": "Fotografie",
       "group": "Samarra",
       "group_en": "Samarra",
       "grid": true,
-      "image": "img/fotografie/samarra/samarra-24.jpg",
+      "image": "img/fotografie/samarra/samarra-01.jpg",
       "status": "Beschikbaar",
-      "alt": "Hopen kelp op het strand voor een rotswand",
-      "alt_en": "Heaps of kelp on the beach in front of a rock wall"
+      "alt": "Golvend zeewier onder helder water met schuim",
+      "alt_en": "Swaying seaweed under clear water with foam"
     },
     {
       "title": "Samarra VII",
       "title_en": "Samarra VII",
-      "category": "Fotografie",
-      "group": "Samarra",
-      "group_en": "Samarra",
-      "grid": true,
-      "image": "img/fotografie/samarra/samarra-22.jpg",
-      "status": "Beschikbaar",
-      "alt": "Oude molen in een groen dal",
-      "alt_en": "Old mill in a green valley"
-    },
-    {
-      "title": "Samarra VIII",
-      "title_en": "Samarra VIII",
-      "category": "Fotografie",
-      "group": "Samarra",
-      "group_en": "Samarra",
-      "grid": true,
-      "image": "img/fotografie/samarra/samarra-13.jpg",
-      "status": "Beschikbaar",
-      "alt": "Stromend water tussen hopen kelp",
-      "alt_en": "Flowing water between heaps of kelp"
-    },
-    {
-      "title": "Samarra IX",
-      "title_en": "Samarra IX",
       "category": "Fotografie",
       "group": "Samarra",
       "group_en": "Samarra",
@@ -1690,20 +1666,32 @@
       "alt_en": "Jagged rock with mussels and a bay"
     },
     {
-      "title": "Samarra X",
-      "title_en": "Samarra X",
+      "title": "Samarra VIII",
+      "title_en": "Samarra VIII",
       "category": "Fotografie",
       "group": "Samarra",
       "group_en": "Samarra",
       "grid": true,
-      "image": "img/fotografie/samarra/samarra-02.jpg",
+      "image": "img/fotografie/samarra/samarra-09.jpg",
       "status": "Beschikbaar",
-      "alt": "Golf die schuimend over een rots met zeewier slaat",
-      "alt_en": "Wave foaming over a rock with seaweed"
+      "alt": "Glanzend aangespoeld kelp voor een rotswand",
+      "alt_en": "Shiny washed-up kelp in front of a rock wall"
     },
     {
-      "title": "Samarra XI",
-      "title_en": "Samarra XI",
+      "title": "Samarra IX",
+      "title_en": "Samarra IX",
+      "category": "Fotografie",
+      "group": "Samarra",
+      "group_en": "Samarra",
+      "grid": true,
+      "image": "img/fotografie/samarra/samarra-22.jpg",
+      "status": "Beschikbaar",
+      "alt": "Oude molen in een groen dal",
+      "alt_en": "Old mill in a green valley"
+    },
+    {
+      "title": "Samarra X",
+      "title_en": "Samarra X",
       "category": "Fotografie",
       "group": "Samarra",
       "group_en": "Samarra",
@@ -1712,6 +1700,18 @@
       "status": "Beschikbaar",
       "alt": "Kiezels tussen bemoste rotsen",
       "alt_en": "Pebbles between mossy rocks"
+    },
+    {
+      "title": "Samarra XI",
+      "title_en": "Samarra XI",
+      "category": "Fotografie",
+      "group": "Samarra",
+      "group_en": "Samarra",
+      "grid": true,
+      "image": "img/fotografie/samarra/samarra-16.jpg",
+      "status": "Beschikbaar",
+      "alt": "Uitgesleten rots vol mosselen voor de zee",
+      "alt_en": "Eroded rock full of mussels in front of the sea"
     },
     {
       "title": "Samarra XII",
@@ -1744,10 +1744,10 @@
       "group": "Samarra",
       "group_en": "Samarra",
       "grid": true,
-      "image": "img/fotografie/samarra/samarra-19.jpg",
+      "image": "img/fotografie/samarra/samarra-27.jpg",
       "status": "Beschikbaar",
-      "alt": "Gouden zeewier onder water van bovenaf",
-      "alt_en": "Golden seaweed under water from above"
+      "alt": "Golf over rotsen met honingraatwormrif en mosselen",
+      "alt_en": "Wave over rocks with honeycomb worm reef and mussels"
     },
     {
       "title": "Samarra XV",
@@ -1756,10 +1756,10 @@
       "group": "Samarra",
       "group_en": "Samarra",
       "grid": true,
-      "image": "img/fotografie/samarra/samarra-21.jpg",
+      "image": "img/fotografie/samarra/samarra-02.jpg",
       "status": "Beschikbaar",
-      "alt": "Rotsige baai met turquoise water",
-      "alt_en": "Rocky bay with turquoise water"
+      "alt": "Golf die schuimend over een rots met zeewier slaat",
+      "alt_en": "Wave foaming over a rock with seaweed"
     },
     {
       "title": "Samarra XVI",
@@ -1780,10 +1780,10 @@
       "group": "Samarra",
       "group_en": "Samarra",
       "grid": true,
-      "image": "img/fotografie/samarra/samarra-25.jpg",
+      "image": "img/fotografie/samarra/samarra-19.jpg",
       "status": "Beschikbaar",
-      "alt": "Ondiepe poel met kelp onder gelaagde rotsen",
-      "alt_en": "Shallow pool with kelp below layered rocks"
+      "alt": "Gouden zeewier onder water van bovenaf",
+      "alt_en": "Golden seaweed under water from above"
     },
     {
       "title": "Samarra XVIII",
@@ -1792,10 +1792,10 @@
       "group": "Samarra",
       "group_en": "Samarra",
       "grid": true,
-      "image": "img/fotografie/samarra/samarra-26.jpg",
+      "image": "img/fotografie/samarra/samarra-24.jpg",
       "status": "Beschikbaar",
-      "alt": "Rots met mosselen voor een turquoise baai",
-      "alt_en": "Rock with mussels in front of a turquoise bay"
+      "alt": "Hopen kelp op het strand voor een rotswand",
+      "alt_en": "Heaps of kelp on the beach in front of a rock wall"
     },
     {
       "title": "Samarra XIX",
@@ -1828,10 +1828,10 @@
       "group": "Samarra",
       "group_en": "Samarra",
       "grid": true,
-      "image": "img/fotografie/samarra/samarra-12.jpg",
+      "image": "img/fotografie/samarra/samarra-13.jpg",
       "status": "Beschikbaar",
-      "alt": "Kelp en stenen in ondiep water",
-      "alt_en": "Kelp and stones in shallow water"
+      "alt": "Stromend water tussen hopen kelp",
+      "alt_en": "Flowing water between heaps of kelp"
     },
     {
       "title": "Samarra XXII",
@@ -1840,10 +1840,10 @@
       "group": "Samarra",
       "group_en": "Samarra",
       "grid": true,
-      "image": "img/fotografie/samarra/samarra-27.jpg",
+      "image": "img/fotografie/samarra/samarra-12.jpg",
       "status": "Beschikbaar",
-      "alt": "Golf over rotsen met honingraatwormrif en mosselen",
-      "alt_en": "Wave over rocks with honeycomb worm reef and mussels"
+      "alt": "Kelp en stenen in ondiep water",
+      "alt_en": "Kelp and stones in shallow water"
     },
     {
       "title": "Samarra XXIII",
@@ -1888,10 +1888,10 @@
       "group": "Lagoa",
       "group_en": "Lagoa",
       "grid": true,
-      "image": "img/fotografie/algarve/algarve-09.jpg",
+      "image": "img/fotografie/algarve/algarve-07.jpg",
       "status": "Beschikbaar",
-      "alt": "Rotseiland in een kalme zee in het ochtendlicht",
-      "alt_en": "Rock island in a calm sea in morning light"
+      "alt": "Kiezelstrand met gestapelde stenen voor een turquoise zee",
+      "alt_en": "Pebble beach with stacked stones in front of a turquoise sea"
     },
     {
       "title": "Lagoa III",
@@ -1900,10 +1900,10 @@
       "group": "Lagoa",
       "group_en": "Lagoa",
       "grid": true,
-      "image": "img/fotografie/algarve/algarve-07.jpg",
+      "image": "img/fotografie/algarve/algarve-06.jpg",
       "status": "Beschikbaar",
-      "alt": "Kiezelstrand met gestapelde stenen voor een turquoise zee",
-      "alt_en": "Pebble beach with stacked stones in front of a turquoise sea"
+      "alt": "Gestapelde stenen op een roze rots in de branding",
+      "alt_en": "Stacked stones on a pink rock in the surf"
     },
     {
       "title": "Lagoa IV",
@@ -1924,50 +1924,14 @@
       "group": "Lagoa",
       "group_en": "Lagoa",
       "grid": true,
-      "image": "img/fotografie/algarve/algarve-06.jpg",
-      "status": "Beschikbaar",
-      "alt": "Gestapelde stenen op een roze rots in de branding",
-      "alt_en": "Stacked stones on a pink rock in the surf"
-    },
-    {
-      "title": "Lagoa VI",
-      "title_en": "Lagoa VI",
-      "category": "Fotografie",
-      "group": "Lagoa",
-      "group_en": "Lagoa",
-      "grid": true,
       "image": "img/fotografie/algarve/algarve-08.jpg",
       "status": "Beschikbaar",
       "alt": "Rode zandsteenwand met een netwerk van lichte aders",
       "alt_en": "Red sandstone wall with a network of pale veins"
     },
     {
-      "title": "Lagoa VII",
-      "title_en": "Lagoa VII",
-      "category": "Fotografie",
-      "group": "Lagoa",
-      "group_en": "Lagoa",
-      "grid": true,
-      "image": "img/fotografie/algarve/algarve-13.jpg",
-      "status": "Beschikbaar",
-      "alt": "Tuin vol torentjes van gestapelde stenen",
-      "alt_en": "Garden full of cairns of stacked stones"
-    },
-    {
-      "title": "Lagoa VIII",
-      "title_en": "Lagoa VIII",
-      "category": "Fotografie",
-      "group": "Lagoa",
-      "group_en": "Lagoa",
-      "grid": true,
-      "image": "img/fotografie/algarve/algarve-16.jpg",
-      "status": "Beschikbaar",
-      "alt": "Donkere poreuze rotsblokken op lichte zandsteen",
-      "alt_en": "Dark porous rocks on pale sandstone"
-    },
-    {
-      "title": "Lagoa IX",
-      "title_en": "Lagoa IX",
+      "title": "Lagoa VI",
+      "title_en": "Lagoa VI",
       "category": "Fotografie",
       "group": "Lagoa",
       "group_en": "Lagoa",
@@ -1978,8 +1942,20 @@
       "alt_en": "Porous weathered rock wall in ochre, grey and white"
     },
     {
-      "title": "Lagoa X",
-      "title_en": "Lagoa X",
+      "title": "Lagoa VII",
+      "title_en": "Lagoa VII",
+      "category": "Fotografie",
+      "group": "Lagoa",
+      "group_en": "Lagoa",
+      "grid": true,
+      "image": "img/fotografie/algarve/algarve-11.jpg",
+      "status": "Beschikbaar",
+      "alt": "Okergele kalksteen met roze vlekken boven het zand",
+      "alt_en": "Ochre limestone with pink patches above the sand"
+    },
+    {
+      "title": "Lagoa VIII",
+      "title_en": "Lagoa VIII",
       "category": "Fotografie",
       "group": "Lagoa",
       "group_en": "Lagoa",
@@ -1990,16 +1966,40 @@
       "alt_en": "Weathered limestone wall with a horizontal cleft"
     },
     {
+      "title": "Lagoa IX",
+      "title_en": "Lagoa IX",
+      "category": "Fotografie",
+      "group": "Lagoa",
+      "group_en": "Lagoa",
+      "grid": true,
+      "image": "img/fotografie/algarve/algarve-02.jpg",
+      "status": "Beschikbaar",
+      "alt": "Rotswand in een grot met drie torentjes van gestapelde stenen in regenbooglicht",
+      "alt_en": "Cave wall with three small cairns of stacked stones in rainbow light"
+    },
+    {
+      "title": "Lagoa X",
+      "title_en": "Lagoa X",
+      "category": "Fotografie",
+      "group": "Lagoa",
+      "group_en": "Lagoa",
+      "grid": true,
+      "image": "img/fotografie/algarve/algarve-17.jpg",
+      "status": "Beschikbaar",
+      "alt": "Okergele rotswand met een spleet en invallend zonlicht",
+      "alt_en": "Ochre rock wall with a cleft and falling sunlight"
+    },
+    {
       "title": "Lagoa XI",
       "title_en": "Lagoa XI",
       "category": "Fotografie",
       "group": "Lagoa",
       "group_en": "Lagoa",
       "grid": true,
-      "image": "img/fotografie/algarve/algarve-11.jpg",
+      "image": "img/fotografie/algarve/algarve-03.jpg",
       "status": "Beschikbaar",
-      "alt": "Okergele kalksteen met roze vlekken boven het zand",
-      "alt_en": "Ochre limestone with pink patches above the sand"
+      "alt": "Drie torentjes van gestapelde stenen voor een okergele rotswand",
+      "alt_en": "Three small cairns of stacked stones in front of an ochre rock wall"
     },
     {
       "title": "Lagoa XII",
@@ -2032,10 +2032,10 @@
       "group": "Lagoa",
       "group_en": "Lagoa",
       "grid": true,
-      "image": "img/fotografie/algarve/algarve-02.jpg",
+      "image": "img/fotografie/algarve/algarve-16.jpg",
       "status": "Beschikbaar",
-      "alt": "Rotswand in een grot met drie torentjes van gestapelde stenen in regenbooglicht",
-      "alt_en": "Cave wall with three small cairns of stacked stones in rainbow light"
+      "alt": "Donkere poreuze rotsblokken op lichte zandsteen",
+      "alt_en": "Dark porous rocks on pale sandstone"
     },
     {
       "title": "Lagoa XV",
@@ -2044,10 +2044,10 @@
       "group": "Lagoa",
       "group_en": "Lagoa",
       "grid": true,
-      "image": "img/fotografie/algarve/algarve-03.jpg",
+      "image": "img/fotografie/algarve/algarve-13.jpg",
       "status": "Beschikbaar",
-      "alt": "Drie torentjes van gestapelde stenen voor een okergele rotswand",
-      "alt_en": "Three small cairns of stacked stones in front of an ochre rock wall"
+      "alt": "Tuin vol torentjes van gestapelde stenen",
+      "alt_en": "Garden full of cairns of stacked stones"
     },
     {
       "title": "Lagoa XVI",
@@ -2056,10 +2056,10 @@
       "group": "Lagoa",
       "group_en": "Lagoa",
       "grid": true,
-      "image": "img/fotografie/algarve/algarve-17.jpg",
+      "image": "img/fotografie/algarve/algarve-09.jpg",
       "status": "Beschikbaar",
-      "alt": "Okergele rotswand met een spleet en invallend zonlicht",
-      "alt_en": "Ochre rock wall with a cleft and falling sunlight"
+      "alt": "Rotseiland in een kalme zee in het ochtendlicht",
+      "alt_en": "Rock island in a calm sea in morning light"
     }
   ]
 }
