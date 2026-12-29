@@ -145,9 +145,11 @@ input::placeholder,textarea::placeholder{color:#4f4a45}
 .spec dt{display:none}
 .spec dt{color:var(--quiet)}
 .spec dd{margin:0}
-.buy .ask{all:unset;cursor:pointer;display:inline-block;font-family:var(--sans);font-size:.72rem;font-weight:400;text-transform:uppercase;letter-spacing:.24em;color:#141312;border:1px solid #141312;padding:.85rem 1.6rem;margin-top:.2rem;transition:background .35s ease,color .35s ease,letter-spacing .35s ease}
-.buy .ask:hover,.buy .ask:focus-visible{background:#141312;color:#fbfaf8;letter-spacing:.3em}
-.buy .ask:disabled{opacity:.35;cursor:default;background:none;color:#141312;letter-spacing:.24em}
+.buy .askrow{display:flex;justify-content:center;width:100%;margin:.4rem 0 .2rem}
+.buy .askrow[hidden]{display:none}
+.buy .ask{all:unset;cursor:pointer;display:inline-block;font-family:var(--sans);font-size:.64rem;font-weight:400;text-transform:uppercase;letter-spacing:.22em;color:#141312;border:1px solid #141312;padding:.6rem 1.15rem;margin-top:.2rem;transition:background .35s ease,color .35s ease,letter-spacing .35s ease}
+.buy .ask:hover,.buy .ask:focus-visible{background:#141312;color:#fbfaf8;letter-spacing:.27em}
+.buy .ask:disabled{opacity:.35;cursor:default;background:none;color:#141312;letter-spacing:.22em}
 .btn{all:unset;cursor:pointer;text-align:center;background:var(--text);color:var(--ground);font-weight:300;text-transform:uppercase;letter-spacing:.2em;font-size:.76rem;padding:1rem 1.4rem}
 .btn:hover{background:#fff}
 .btn:focus-visible{outline:1px solid var(--text);outline-offset:3px}
@@ -459,8 +461,9 @@ html[lang="nl"] .en,html[lang="en"] .nl{display:none}
         <dt data-i18n="d_tech">Techniek</dt><dd id="bTech"></dd>
         <dt data-i18n="d_size" id="bSizeL">Afmetingen</dt><dd id="bSize"></dd>
         <dt data-i18n="d_year" id="bYearL">Jaar</dt><dd id="bYear"></dd>
-        <dt data-i18n="d_price">Prijs</dt><dd id="bPrice">Op aanvraag</dd>
+        <dt data-i18n="d_price" id="bPriceL">Prijs</dt><dd id="bPrice">Op aanvraag</dd>
       </dl>
+      <div class="askrow" id="bAsk" hidden></div>
       <button class="btn" type="button" id="bBuy" data-i18n="buy">Dit werk kopen</button>
       <form id="bForm" hidden>
         <label for="bName"><span data-i18n="f_name">Naam</span><input id="bName" required autocomplete="name"></label>
@@ -703,7 +706,8 @@ document.getElementById('wall').addEventListener('click',e=>{
   document.getElementById('bYear').textContent=w.dataset.year;document.getElementById('bYear').hidden=document.getElementById('bYearL').hidden=!w.dataset.year;
   const _sold=w.dataset.status==='Verkocht',_ask=!_sold&&w.dataset.price===tr('on_request');
   const _bp=document.getElementById('bPrice');
-  if(_ask){_bp.innerHTML='';const a=document.createElement('button');a.type='button';a.className='ask';a.textContent=tr('on_request');a.addEventListener('click',()=>{a.disabled=true;bBuy.click();});_bp.appendChild(a);}
+  const _ar=document.getElementById('bAsk');_ar.innerHTML='';_ar.hidden=!_ask;_bp.hidden=document.getElementById('bPriceL').hidden=_ask;
+  if(_ask){const a=document.createElement('button');a.type='button';a.className='ask';a.textContent=tr('on_request');a.addEventListener('click',()=>{a.disabled=true;bBuy.click();});_ar.appendChild(a);}
   else _bp.textContent=_sold?tr('sold'):w.dataset.price;
   f.hidden=true;done.hidden=true;bBuy.hidden=_sold||_ask;f.reset();
   buy.hidden=false;buy.scrollTop=0;document.body.style.overflow='hidden';document.documentElement.classList.add('buy-open');setTheme('#fbfaf8');
