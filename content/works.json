@@ -138,17 +138,20 @@
       "title": "Champagne voor Parkheuvel",
       "title_en": "Champagne for Parkheuvel",
       "category": "Champagne",
-      "image": "vid/champagne-fles.jpg",
-      "image2": "img/champagne/fles-tafel.jpg",
+      "image": "img/champagne/fles-tafel.jpg",
       "technique": "Handbeschilderd glas",
       "technique_en": "Hand-painted glass",
       "price": "Op aanvraag",
       "status": "Beschikbaar",
-      "alt": "Tweeluik: video van een hand die de beschilderde fles ronddraait, en de fles op een houten tafel",
-      "alt_en": "Diptych: video of a hand turning the painted bottle, and the bottle on a wooden table",
-      "video": "vid/champagne-fles.mp4",
+      "alt": "Handbeschilderde champagnefles op een houten tafel, met een video waarin een hand de fles ronddraait",
+      "alt_en": "Hand-painted champagne bottle on a wooden table, with a video of a hand turning the bottle",
       "group": "Op aanvraag",
-      "group_en": "Made to order"
+      "group_en": "Made to order",
+      "images": [
+        "img/champagne/fles-tafel.jpg",
+        "vid/champagne-fles.mp4"
+      ],
+      "grid": true
     },
     {
       "title": "Beschilderde champagneflessen",
@@ -1141,7 +1144,8 @@
       "image": "img/champagne/tuin.jpg",
       "alt": "Twee handbeschilderde champagneflessen in een tuin, de ene met roze lathyrus, de andere met paarse blauweregen",
       "alt_en": "Two hand-painted champagne bottles in a garden, one with pink sweet peas, the other with purple wisteria",
-      "grid": true
+      "grid": true,
+      "objpos": "50% 72%"
     },
     {
       "title": "Rotsen in de branding",
