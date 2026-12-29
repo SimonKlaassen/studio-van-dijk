@@ -536,7 +536,7 @@ function workHTML(w){
   const extra=(w.image2?` data-img2="${esc(rel(w.image2))}"`:'')+(w.video?` data-video="${esc(rel(w.video))}"`:'')+(w.spin?` data-spin="${esc(rel(w.spin))}" data-frames="${+w.frames||36}"`:'')+(Array.isArray(w.images)&&w.images.length?` data-gallery="${esc(w.images.map(rel).join('|'))}"`:'');
   const m=String(w.size||'').match(/(\d+(?:[.,]\d+)?)\s*[x×]\s*(\d+(?:[.,]\d+)?)/i);
   const sc=m&&!w.video&&!w.image2&&!w.spin&&!w.grid?` scaled" style="--wcm:${parseFloat(m[1].replace(',','.'))};--hcm:${parseFloat(m[2].replace(',','.'))}`:'';
-  return `<figure class="work${w.featured?' feat':''}${w.wide?' wide':''}${w.fit?' fit':''}${w.pair?' pair':''}${w.cutout?' cutout':''}${w.grid?' grid':''}${w.nocap?' nocap':''}${w.static?' static':''}${sc}" ${data}${extra}><button type="button" aria-label="${esc(w.title)}, ${tr(sold?'view':'view_buy')}">${media}</button><figcaption><span>${esc(w.title)}${w.year?`<span class="yr">, ${esc(w.year)}</span>`:''}</span><span>${right}</span></figcaption>${w.homelink?`<a class="sslink" href="#${CATS[w.category]||''}"><span class="nl">${esc(w.homelink)}</span><span class="en">${esc(w.homelink_en||w.homelink)}</span> →</a>`:''}</figure>`;
+  return `<figure class="work${w.featured?' feat':''}${w.wide?' wide':''}${w.fit?' fit':''}${w.pair?' pair':''}${w.pairstart?' pair-start':''}${w.cutout?' cutout':''}${w.grid?' grid':''}${w.nocap?' nocap':''}${w.static?' static':''}${sc}" ${data}${extra}><button type="button" aria-label="${esc(w.title)}, ${tr(sold?'view':'view_buy')}">${media}</button><figcaption><span>${esc(w.title)}${w.year?`<span class="yr">, ${esc(w.year)}</span>`:''}</span><span>${right}</span></figcaption>${w.homelink?`<a class="sslink" href="#${CATS[w.category]||''}"><span class="nl">${esc(w.homelink)}</span><span class="en">${esc(w.homelink_en||w.homelink)}</span> →</a>`:''}</figure>`;
 }
 function ssGo(ss,d){const im=[...ss.querySelectorAll('img')];let i=im.findIndex(x=>x.classList.contains('on'));im[i].classList.remove('on');i=(i+d+im.length)%im.length;im[i].classList.add('on');
   const n=im[(i+1)%im.length];if(n.loading==='lazy')n.loading='eager';ss.querySelector('.ssn').textContent=(i+1)+' / '+im.length;}
@@ -582,10 +582,10 @@ function sizePairs(){
   for(let i=0;i<vis.length;i++){
     if(!vis[i].classList.contains('pair'))continue;
     const grp=[];while(i<vis.length&&vis[i].classList.contains('pair'))grp.push(vis[i++]);i--;
-    const ref=vis[vis.indexOf(grp[0])-1];const ri=ref&&ref.querySelector('img');if(!ri)continue;
-    const W=ri.getBoundingClientRect().width;const imgs=grp.map(g=>g.querySelector('img'));
+    const ref=vis[vis.indexOf(grp[0])-1];const ri=ref&&!ref.classList.contains('pair-start')&&!grp[0].classList.contains('pair-start')&&ref.querySelector('img');
+    const W=ri?ri.getBoundingClientRect().width:(row.clientWidth-parseFloat(getComputedStyle(row).paddingLeft)-parseFloat(getComputedStyle(row).paddingRight));const imgs=grp.map(g=>g.querySelector('img'));
     if(imgs.some(m=>!m||!m.naturalWidth))continue;
-    const sc=grp.map(g=>+g.dataset.ps||1);const sumA=imgs.reduce((t,m,k)=>t+sc[k]*m.naturalWidth/m.naturalHeight,0);const H0=(W-gap*(grp.length-1))/sumA;
+    const sc=grp.map(g=>+g.dataset.ps||1);const sumA=imgs.reduce((t,m,k)=>t+sc[k]*m.naturalWidth/m.naturalHeight,0);let H0=(W-gap*(grp.length-1))/sumA;if(grp[0].classList.contains('pair-start'))H0=Math.min(H0,(innerHeight-150)/Math.max(...sc));
     grp.forEach((g,k)=>{const H=H0*sc[k];g.style.setProperty('--pw',(H*imgs[k].naturalWidth/imgs[k].naturalHeight).toFixed(1)+'px');g.style.setProperty('--ph',H.toFixed(1)+'px');g.classList.add('paired');});
   }
 }
