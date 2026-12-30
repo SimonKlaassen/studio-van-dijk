@@ -116,7 +116,10 @@
       "image": "img/champagne/ibiza.jpg",
       "alt": "Zeven handbeschilderde champagneflessen en een grote fles op een zwarte tafel, met bloemen, een kolibrie en de namen van Ibizaanse clubs",
       "alt_en": "Seven hand-painted champagne bottles and a large bottle on a black table, with flowers, a hummingbird and the names of Ibiza clubs",
-      "hero": true
+      "hero": true,
+      "home": 99,
+      "homelink": "Bekijk alle champagneflessen",
+      "homelink_en": "View all champagne bottles"
     },
     {
       "category": "Champagne",
