@@ -291,7 +291,9 @@ html[lang="nl"] .en,html[lang="en"] .nl{display:none}
 .row .work[data-cat="champagne"][hidden]{display:none}
 .row .work[data-cat="champagne"] > button{display:block;width:100%;line-height:0}
 .row .work[data-cat="champagne"] img{display:block;width:100%!important;height:auto!important;max-width:none!important;max-height:none!important;aspect-ratio:4/5;object-fit:cover}
-.row .work.hero[data-cat="champagne"]{grid-column:span 4;grid-row:span 2;align-self:stretch!important;display:block!important}
+.row .work.hero[data-cat="champagne"]{grid-column:span 4;grid-row:span 2;align-self:stretch!important}
+.row .work.hero[data-cat="champagne"]:not([hidden]){display:block!important}
+.row .work.hero[data-cat="champagne"][hidden]{display:none!important}
 .row .work.hero[data-cat="champagne"]{position:relative}.row .work.hero[data-cat="champagne"] > button{position:absolute;inset:0;height:100%}
 .row .work.hero[data-cat="champagne"] img{height:100%!important;aspect-ratio:auto}
 .row .work.half[data-cat="champagne"]{grid-column:span 3}
