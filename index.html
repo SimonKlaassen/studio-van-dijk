@@ -145,7 +145,7 @@ input::placeholder,textarea::placeholder{color:#4f4a45}
 .spec dt{display:none}
 .spec dt{color:var(--quiet)}
 .spec dd{margin:0}
-.buy .askrow{display:flex;align-items:center;margin:0}
+.buy .askrow{display:flex;justify-content:center;width:100%;margin:.6rem 0 .2rem}
 .buy .askrow[hidden]{display:none}
 .buy .ask{all:unset;cursor:pointer;display:inline-block;font-family:var(--sans);font-size:.64rem;font-weight:400;text-transform:uppercase;letter-spacing:.22em;color:#141312;border:1px solid #141312;padding:.6rem 1.15rem;margin-top:.2rem;transition:background .35s ease,color .35s ease,letter-spacing .35s ease}
 .buy .ask:hover,.buy .ask:focus-visible{background:#141312;color:#fbfaf8;letter-spacing:.27em}
@@ -475,12 +475,13 @@ html[lang="nl"] .en,html[lang="en"] .nl{display:none}
       <button class="wnav prev" type="button" id="wPrev" aria-label="Vorig werk">‹</button><button class="wnav next" type="button" id="wNext" aria-label="Volgend werk">›</button>
       <h2 id="bTitle"></h2>
       <dl class="spec">
-        <dt data-i18n="d_cat">Categorie</dt><dd id="bCat"></dd><dd class="askrow" id="bAsk" hidden></dd>
+        <dt data-i18n="d_cat">Categorie</dt><dd id="bCat"></dd>
         <dt data-i18n="d_tech">Techniek</dt><dd id="bTech"></dd>
         <dt data-i18n="d_size" id="bSizeL">Afmetingen</dt><dd id="bSize"></dd>
         <dt data-i18n="d_year" id="bYearL">Jaar</dt><dd id="bYear"></dd>
         <dt data-i18n="d_price" id="bPriceL">Prijs</dt><dd id="bPrice">Op aanvraag</dd>
       </dl>
+      <div class="askrow" id="bAsk" hidden></div>
       <button class="btn" type="button" id="bBuy" data-i18n="buy">Dit werk kopen</button>
       <form id="bForm" hidden>
         <label for="bName"><span data-i18n="f_name">Naam</span><input id="bName" required autocomplete="name"></label>

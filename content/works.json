@@ -231,8 +231,8 @@
       "half": true
     },
     {
-      "title": "Toren aan zee",
-      "title_en": "Tower by the sea",
+      "title": "Drietand aan zee",
+      "title_en": "Trident by the sea",
       "category": "Keramiek",
       "image": "img/keramiek/toren-strand.jpg",
       "featured": true,
@@ -253,6 +253,7 @@
         "img/keramiek/slideshow/21.jpg",
         "img/keramiek/slideshow/00.jpg",
         "img/keramiek/slideshow/01.jpg",
+        "img/keramiek/slideshow/samarra-schaal.jpg",
         "img/keramiek/slideshow/11.jpg",
         "img/keramiek/slideshow/12.jpg",
         "img/keramiek/slideshow/13.jpg",
