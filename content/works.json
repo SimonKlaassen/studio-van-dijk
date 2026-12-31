@@ -965,6 +965,27 @@
       ]
     },
     {
+      "title": "Paard van Troje III",
+      "title_en": "Trojan Horse III",
+      "category": "Keramiek",
+      "image": "img/keramiek/paard-strand-n4.jpg",
+      "technique": "Geglazuurde keramiek",
+      "technique_en": "Glazed ceramics",
+      "price": "€ 2.500",
+      "status": "Beschikbaar",
+      "alt": "Keramieken paard met lange gegroefde manen en een gespikkeld wit, groen en zwart glazuur, in het schuim van de branding",
+      "alt_en": "Ceramic horse with a long ridged mane and speckled white, green and black glaze, in the foam of the surf",
+      "images": [
+        "img/keramiek/paard-strand-n4.jpg",
+        "img/keramiek/paard-strand-n1.jpg",
+        "img/keramiek/paard-strand-n3.jpg",
+        "img/keramiek/paard.jpg"
+      ],
+      "group": "Paarden van Troje",
+      "group_en": "Trojan Horses",
+      "span2": true
+    },
+    {
       "category": "Keramiek",
       "grid": true,
       "year": "2026",
@@ -995,27 +1016,6 @@
       "alt_en": "Ceramic horse",
       "spin": "img/keramiek/paard-02",
       "frames": 30
-    },
-    {
-      "title": "Paard van Troje III",
-      "title_en": "Trojan Horse III",
-      "category": "Keramiek",
-      "image": "img/keramiek/paard-strand-n4.jpg",
-      "technique": "Geglazuurde keramiek",
-      "technique_en": "Glazed ceramics",
-      "price": "€ 2.500",
-      "status": "Beschikbaar",
-      "alt": "Keramieken paard met lange gegroefde manen en een gespikkeld wit, groen en zwart glazuur, in het schuim van de branding",
-      "alt_en": "Ceramic horse with a long ridged mane and speckled white, green and black glaze, in the foam of the surf",
-      "images": [
-        "img/keramiek/paard-strand-n4.jpg",
-        "img/keramiek/paard-strand-n1.jpg",
-        "img/keramiek/paard-strand-n3.jpg",
-        "img/keramiek/paard.jpg"
-      ],
-      "fit": true,
-      "group": "Paarden van Troje",
-      "group_en": "Trojan Horses"
     },
     {
       "title": "Kopje I",
