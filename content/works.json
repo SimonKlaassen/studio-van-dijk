@@ -1400,7 +1400,10 @@
       "image": "img/fotografie/adraga/adraga-13.jpg",
       "status": "Beschikbaar",
       "alt": "Donkere rotswand die opstijgt in de mist",
-      "alt_en": "Dark rock wall rising into the fog"
+      "alt_en": "Dark rock wall rising into the fog",
+      "home": 3,
+      "homelink": "Bekijk alle fotografie",
+      "homelink_en": "View all photography"
     },
     {
       "title": "Adraga XII",

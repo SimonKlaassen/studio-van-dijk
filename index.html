@@ -304,6 +304,9 @@ html[lang="nl"] .en,html[lang="en"] .nl{display:none}
 
 .row:not(.home) .work[data-cat="champagne"] figcaption{display:none}
 .row.home .work.hero[data-cat="champagne"]{flex:0 0 100%;text-align:center}
+.row.home .work.grid[data-cat="fotografie"]{flex:0 0 100%!important;text-align:center}
+.row.home .work.grid[data-cat="fotografie"] img{width:auto!important;max-width:100%!important;height:auto!important;max-height:calc(100svh - 8rem)!important;aspect-ratio:auto!important;object-fit:contain!important;margin:0 auto}
+.row.home .work.grid[data-cat="fotografie"] figcaption{display:none}
 .row.home .work.hero[data-cat="champagne"] img{width:auto!important;max-width:100%!important;height:auto!important;max-height:calc(100svh - 8rem)!important;margin:0 auto}
 .row.home .work.hero[data-cat="champagne"] figcaption{display:none}
 .catview:has(.work[data-cat="fotografie"]:not([hidden])) #catHead{display:none}
