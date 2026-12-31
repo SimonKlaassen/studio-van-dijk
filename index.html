@@ -380,7 +380,7 @@ html[lang="nl"] .en,html[lang="en"] .nl{display:none}
 
   <main id="wall">
     <p class="loading" id="loading" data-i18n="loading">Werken laden…</p>
-    <section class="catview" id="catview" hidden><h2 class="cathead" id="catHead"></h2><div class="row" id="row"></div><p class="champmore" id="schilMore" hidden><a href="/schilderkunst/" data-i18n="schil_more">Meer over de schilderijen van Merel →</a></p><p class="champmore" id="tekMore" hidden><a href="/tekeningen/" data-i18n="tek_more">Meer over de tekeningen van Merel →</a></p><p class="champmore" id="kerMore" hidden><a href="/keramiek/" data-i18n="ker_more">Meer over de keramiek van Merel →</a></p><p class="champmore" id="champMore" hidden><a href="/champagne/" data-i18n="champ_more">Meer over beschilderde champagneflessen →</a></p></section>
+    <section class="catview" id="catview" hidden><h2 class="cathead" id="catHead"></h2><div class="row" id="row"></div><p class="champmore" id="tekMore" hidden><a href="/tekeningen/" data-i18n="tek_more">Meer over de tekeningen van Merel →</a></p><p class="champmore" id="kerMore" hidden><a href="/keramiek/" data-i18n="ker_more">Meer over de keramiek van Merel →</a></p><p class="champmore" id="champMore" hidden><a href="/champagne/" data-i18n="champ_more">Meer over beschilderde champagneflessen →</a></p></section>
     <section class="about doc" id="privacy" hidden>
       <div class="nl">
         <h2>Privacyverklaring</h2>
@@ -588,7 +588,6 @@ function route(){
   document.querySelectorAll('.rowbreak,.subhead').forEach(s=>{s.hidden=s.dataset.cat!==cat;});
   document.getElementById('champMore').hidden=cat!=='champagne';
   document.getElementById('kerMore').hidden=cat!=='keramiek';
-  document.getElementById('schilMore').hidden=cat!=='schilderkunst';
   document.getElementById('tekMore').hidden=cat!=='tekeningen';
   document.getElementById('row').classList.toggle('single',works.filter(w=>!w.hidden).length===1);
   const cv=document.getElementById('catview');cv.hidden=!(cat||home&&works.some(w=>w.dataset.home));
